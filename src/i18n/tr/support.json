@@ -13,7 +13,7 @@
     "items": [
       {
         "q": "Manilo ücretsiz mi?",
-        "a": "Evet. Bireysel takibin her özelliği sonsuza dek ücretsiz — sınırsız işlem, hesap, kategori, bütçe, çoklu para birimi, CSV içe ve dışa aktarma ve fişler. Manilo Cloud ($2.99/ay veya $22.99/yıl) şunları ekler: yapay zekayla ses ve fotoğraf kaydı, cihazlar arası senkronizasyon, Siri kısayolları, Apple Watch'tan kayıt, Telegram botu, Apple Wallet otomasyonu, web paneli, aile ve grup paylaşımı ve Claude ile ChatGPT için MCP entegrasyonu."
+        "a": "Evet. Bireysel takibin her özelliği sonsuza dek ücretsiz — sınırsız işlem, hesap, kategori, bütçe, çoklu para birimi, CSV içe ve dışa aktarma ve fişler. Manilo Cloud ($5.99/ay veya $39.99/yıl) şunları ekler: yapay zekayla ses ve fotoğraf kaydı, cihazlar arası senkronizasyon, Siri kısayolları, Apple Watch'tan kayıt, Telegram botu, Apple Wallet otomasyonu, web paneli, aile ve grup paylaşımı ve Claude ile ChatGPT için MCP entegrasyonu."
       },
       {
         "q": "Manilo çoklu para birimi takibi yapıyor mu?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Manilo Cloud ne kadar?",
-        "a": "Manilo Cloud ayda $2.99 ya da yılda $22.99 (ayda yaklaşık $1.92; aylık plana kıyasla %36 tasarruf). 7 günlük ücretsiz deneme dahildir — deneme bitene kadar ücret alınmaz. iPhone'da Ayarlar → [Adın] → Abonelikler yolundan istediğin an iptal edebilirsin. Abonelikler Apple tarafından yönetilir."
+        "a": "Manilo Cloud ayda $5.99 ya da yılda $39.99 (ayda yaklaşık $3.33; aylık plana kıyasla %44 tasarruf). 7 günlük ücretsiz deneme dahildir — deneme bitene kadar ücret alınmaz. iPhone'da Ayarlar → [Adın] → Abonelikler yolundan istediğin an iptal edebilirsin. Abonelikler Apple tarafından yönetilir."
       }
     ]
   },

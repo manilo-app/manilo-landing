@@ -200,8 +200,8 @@
       {
         "id": "price",
         "q": "How much is Cloud?",
-        "a": "$2.99/month or $22.99/year (~$1.92/mo). 7-day free trial. Cancel anytime.",
-        "schemaA": "$2.99/month or $22.99/year (about $1.92/month). 7-day free trial. Cancel anytime."
+        "a": "$5.99/month or $39.99/year (~$3.33/mo). 7-day free trial. Cancel anytime.",
+        "schemaA": "$5.99/month or $39.99/year (about $3.33/month). 7-day free trial. Cancel anytime."
       },
       {
         "id": "android",

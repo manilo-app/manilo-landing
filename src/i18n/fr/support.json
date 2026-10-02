@@ -13,7 +13,7 @@
     "items": [
       {
         "q": "Manilo est-il gratuit ?",
-        "a": "Oui. Toutes les fonctions de suivi en solo sont gratuites pour toujours — transactions, comptes, catégories et budgets illimités, multidevise, import et export CSV, et reçus. Manilo Cloud ($2.99/mois ou $22.99/an) ajoute la saisie par IA à la voix et par photo, la synchronisation multi-appareils, les raccourcis Siri, l’enregistrement depuis l’Apple Watch, le bot Telegram, l’automatisation Apple Wallet, le tableau de bord web, le partage en famille et en groupe, et l’intégration MCP avec Claude et ChatGPT."
+        "a": "Oui. Toutes les fonctions de suivi en solo sont gratuites pour toujours — transactions, comptes, catégories et budgets illimités, multidevise, import et export CSV, et reçus. Manilo Cloud ($5.99/mois ou $39.99/an) ajoute la saisie par IA à la voix et par photo, la synchronisation multi-appareils, les raccourcis Siri, l’enregistrement depuis l’Apple Watch, le bot Telegram, l’automatisation Apple Wallet, le tableau de bord web, le partage en famille et en groupe, et l’intégration MCP avec Claude et ChatGPT."
       },
       {
         "q": "Manilo gère-t-il plusieurs devises ?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Combien coûte Manilo Cloud ?",
-        "a": "Manilo Cloud coûte $2.99 par mois ou $22.99 par an (soit environ $1.92 par mois, 36 % d’économie par rapport au mensuel). Un essai gratuit de 7 jours est inclus — vous n’êtes débité qu’à la fin de l’essai. Annulez à tout moment depuis Réglages → [Votre nom] → Abonnements sur iPhone. Les abonnements sont gérés par Apple."
+        "a": "Manilo Cloud coûte $5.99 par mois ou $39.99 par an (soit environ $3.33 par mois, 44 % d’économie par rapport au mensuel). Un essai gratuit de 7 jours est inclus — vous n’êtes débité qu’à la fin de l’essai. Annulez à tout moment depuis Réglages → [Votre nom] → Abonnements sur iPhone. Les abonnements sont gérés par Apple."
       }
     ]
   },

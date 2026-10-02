@@ -13,7 +13,7 @@
     "items": [
       {
         "q": "¿Manilo es gratis?",
-        "a": "Sí. Todas las funciones para llevar tus gastos tú solo son gratis para siempre: transacciones, cuentas, categorías y presupuestos sin límite, multimoneda, importación y exportación CSV, y recibos. Manilo Cloud ($2.99/mes o $22.99/año) agrega el registro con IA por voz y foto, la sincronización entre dispositivos, los atajos de Siri, el registro desde Apple Watch, el bot de Telegram, la automatización de Apple Wallet, el panel web, compartir en familia y en grupo, y la integración MCP con Claude y ChatGPT."
+        "a": "Sí. Todas las funciones para llevar tus gastos tú solo son gratis para siempre: transacciones, cuentas, categorías y presupuestos sin límite, multimoneda, importación y exportación CSV, y recibos. Manilo Cloud ($5.99/mes o $39.99/año) agrega el registro con IA por voz y foto, la sincronización entre dispositivos, los atajos de Siri, el registro desde Apple Watch, el bot de Telegram, la automatización de Apple Wallet, el panel web, compartir en familia y en grupo, y la integración MCP con Claude y ChatGPT."
       },
       {
         "q": "¿Manilo maneja varias monedas?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "¿Cuánto cuesta Manilo Cloud?",
-        "a": "Manilo Cloud cuesta $2.99 al mes o $22.99 al año (equivalente a unos $1.92 al mes, un ahorro del 36% frente al plan mensual). Incluye 7 días de prueba gratis: no se te cobra hasta que termina la prueba. Cancela cuando quieras en Configuración → [Tu nombre] → Suscripciones en el iPhone. Las suscripciones las administra Apple."
+        "a": "Manilo Cloud cuesta $5.99 al mes o $39.99 al año (equivalente a unos $3.33 al mes, un ahorro del 44% frente al plan mensual). Incluye 7 días de prueba gratis: no se te cobra hasta que termina la prueba. Cancela cuando quieras en Configuración → [Tu nombre] → Suscripciones en el iPhone. Las suscripciones las administra Apple."
       }
     ]
   },

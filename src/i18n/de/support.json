@@ -13,7 +13,7 @@
     "items": [
       {
         "q": "Ist Manilo kostenlos?",
-        "a": "Ja. Alles zum Erfassen für dich allein ist für immer kostenlos — unbegrenzt Transaktionen, Konten, Kategorien, Budgets, mehrere Währungen, CSV-Import und -Export sowie Belege. Manilo Cloud ($2.99/Monat oder $22.99/Jahr) ergänzt AI-Erfassung per Sprache und Foto, Sync über mehrere Geräte, Siri-Kurzbefehle, Erfassen auf der Apple Watch, den Telegram-Bot, Apple-Wallet-Automatisierung, das Web-Dashboard, Teilen mit Familie und Gruppen sowie die MCP-Integration mit Claude und ChatGPT."
+        "a": "Ja. Alles zum Erfassen für dich allein ist für immer kostenlos — unbegrenzt Transaktionen, Konten, Kategorien, Budgets, mehrere Währungen, CSV-Import und -Export sowie Belege. Manilo Cloud ($5.99/Monat oder $39.99/Jahr) ergänzt AI-Erfassung per Sprache und Foto, Sync über mehrere Geräte, Siri-Kurzbefehle, Erfassen auf der Apple Watch, den Telegram-Bot, Apple-Wallet-Automatisierung, das Web-Dashboard, Teilen mit Familie und Gruppen sowie die MCP-Integration mit Claude und ChatGPT."
       },
       {
         "q": "Kann Manilo mehrere Währungen verwalten?",
@@ -61,7 +61,7 @@
       },
       {
         "q": "Was kostet Manilo Cloud?",
-        "a": "Manilo Cloud kostet $2.99 pro Monat oder $22.99 pro Jahr (das sind etwa $1.92 pro Monat — 36 % gespart gegenüber der Monatszahlung). 7 Tage kostenlos testen sind inklusive — abgebucht wird erst, wenn die Testphase endet. Du kannst jederzeit auf dem iPhone unter Einstellungen → [dein Name] → Abonnements kündigen. Die Abos verwaltet Apple."
+        "a": "Manilo Cloud kostet $5.99 pro Monat oder $39.99 pro Jahr (das sind etwa $3.33 pro Monat — 44 % gespart gegenüber der Monatszahlung). 7 Tage kostenlos testen sind inklusive — abgebucht wird erst, wenn die Testphase endet. Du kannst jederzeit auf dem iPhone unter Einstellungen → [dein Name] → Abonnements kündigen. Die Abos verwaltet Apple."
       }
     ]
   },
