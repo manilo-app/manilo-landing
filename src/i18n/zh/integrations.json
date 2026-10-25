@@ -212,5 +212,10 @@
     "iosCta": "获取 iOS 应用",
     "helpIntro": "卡住了，或缺你在用的客户端？",
     "helpLink": "帮助中心"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

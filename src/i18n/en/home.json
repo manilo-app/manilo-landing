@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Manilo — Multi-currency expense tracker for iOS",
-    "description": "Multi-currency expense tracker for iOS. Multi-currency, on-device speech, no ads. Talk to Manilo from Claude, ChatGPT, and any AI assistant via MCP. Free on the App Store.",
+    "title": "AI expense tracker for iPhone, ChatGPT and Claude – Manilo",
+    "description": "Multi-currency expense tracker for iPhone with on-device speech and no ads. Ask ChatGPT or Claude about your spending via MCP. Free on the App Store.",
     "ogDescription": "Track any expense in any currency. Free, no ads. Talk to Manilo from Claude, ChatGPT, and any AI assistant via MCP.",
     "keywords": "multi-currency expense tracker, multi currency expense, expense tracker no ads, mcp expense tracker, claude expense tracker, apple watch expense tracker, siri expense logger",
     "ogImageAlt": "Manilo — multi-currency expense tracker for iOS",
-    "twitterTitle": "Manilo — Multi-currency expense tracker for iOS",
+    "twitterTitle": "AI expense tracker for iPhone, ChatGPT and Claude – Manilo",
     "twitterDescription": "Track any expense in any currency. Free, no ads. Works with Claude, ChatGPT, and any AI via MCP."
   },
   "jsonLd": {
@@ -206,8 +206,8 @@
       {
         "id": "android",
         "q": "Is there an Android version?",
-        "a": "Not yet. Manilo is iOS-only today. Android is on the roadmap — drop us a line if you want to be notified.",
-        "schemaA": "Not yet. Manilo is iOS-only today. Android is on the roadmap — contact support@manilo.app if you want to be notified."
+        "a": "Manilo is iOS only (iPhone, iPad, Apple Watch).",
+        "schemaA": "Manilo is iOS only (iPhone, iPad, Apple Watch). Contact support@manilo.app with any questions."
       },
       {
         "id": "offline",
@@ -244,5 +244,16 @@
     "sub": "Manilo is free for everything you'd want as a solo user. Cloud unlocks every device, every surface, every shared group.",
     "download": "Download on the App Store",
     "pricing": "See pricing"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

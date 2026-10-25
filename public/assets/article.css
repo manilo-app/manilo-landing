@@ -1,0 +1,29 @@
+/* Guides, Help articles and their hubs. Loaded after doc.css, whose numbered h2 style does not fit Markdown bodies */
+.article-hero h1 { font-size: clamp(30px, 4.4vw, 44px); }
+.breadcrumb { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.breadcrumb a:hover { color: var(--foreground); }
+.article-meta a { color: var(--primary-light); }
+.article-lede { max-width: 70ch; margin-top: 14px; font-size: 17px; line-height: 1.7; color: var(--foreground-dim); text-wrap: pretty; }
+
+.article { padding-bottom: 80px; }
+.article h2 { display: block; margin: 40px 0 14px; }
+.article h2::before { content: none; }
+.article > :first-child, .article section > h2:first-child { margin-top: 0; }
+.doc__body.article code { white-space: normal; overflow-wrap: anywhere; }
+.article table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 14px; }
+.article th, .article td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border-soft); }
+.article th { color: var(--foreground); font-weight: 600; }
+.article td { color: var(--foreground-dim); line-height: 1.55; }
+.article blockquote { margin: 16px 0; padding-left: 18px; border-left: 3px solid var(--primary); }
+
+.guide-cta { margin-top: 48px; padding: 24px; }
+.guide-cta__buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.article .guide-cta__buttons a.btn { color: var(--foreground); }
+.article .guide-cta__buttons a.btn:hover { text-decoration: none; }
+
+.article .hub-list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 12px; }
+.article .hub-list li { margin: 0; }
+.article .hub-list a { display: block; padding: 16px 18px; border: 1px solid var(--border-soft); border-radius: var(--radius-md); background: rgba(8, 8, 18, 0.5); }
+.article .hub-list a:hover { border-color: var(--primary); text-decoration: none; }
+.hub-list strong { display: block; font-size: 16px; color: var(--foreground); }
+.hub-list span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.55; color: var(--foreground-dim); }

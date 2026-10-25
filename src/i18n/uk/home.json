@@ -264,7 +264,7 @@
       {
         "id": "android",
         "q": "А версія для Android є?",
-        "a": "Поки що ні. Сьогодні Manilo — лише для iOS. Android у планах: напиши нам, і ми повідомимо, щойно він з’явиться."
+        "a": "Manilo працює лише на iOS (iPhone, iPad, Apple Watch)."
       },
       {
         "id": "offline",
@@ -299,5 +299,16 @@
     "sub": "Все для особистого обліку — безкоштовно. Cloud відкриває кожен пристрій, кожен канал запису і кожну спільну групу.",
     "download": "Завантажити в App Store",
     "pricing": "Подивитися ціни"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

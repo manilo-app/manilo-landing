@@ -139,5 +139,10 @@
     "body1": "आपके पास जो भी स्टेटमेंट एक्सपोर्ट पहले से है, उसे लें, कनेक्ट करें और चैट में डाल दें। तीन स्टेप, फिर कभी झंझट नहीं।",
     "body2Pre": "Manilo को एक अकेला इंडी डेवलपर बनाता है। अगर आपका स्टेटमेंट फ़ॉर्मैट इसे अटका दे, या कुछ और खटके, तो हमें",
     "body2Post": " पर लिखें। फ़ीडबैक से ही तय होता है कि आगे क्या बनेगा।"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

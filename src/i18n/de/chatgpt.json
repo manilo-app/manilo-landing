@@ -139,5 +139,10 @@
     "body1": "Nimm irgendeinen Kontoauszug, den du schon hast, verbinde dich und lade ihn in den Chat. Drei Schritte — danach nie wieder.",
     "body2Pre": "Manilo wird von einem einzigen Indie-Entwickler gebaut. Wenn dein Auszugsformat es aus der Bahn wirft oder sonst etwas komisch wirkt, schreib an",
     "body2Post": ". Feedback prägt wirklich, was als Nächstes entsteht."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

@@ -36,5 +36,10 @@
     "accept": "同意する",
     "decline": "拒否する",
     "privacy": "プライバシーポリシー"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

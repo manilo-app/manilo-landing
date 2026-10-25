@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { navUrl, type Locale } from '../../i18n/config';
 import { getDict } from '../../i18n';
+import { APP_STORE_URL } from '../../consts';
 import { BANKS } from '../../data/banks';
 
 interface Props {
@@ -37,7 +38,7 @@ const techArticleLd = {
     name: 'Manilo',
     operatingSystem: 'iOS 15+',
     applicationCategory: 'FinanceApplication',
-    url: 'https://apps.apple.com/app/id6761738170',
+    url: APP_STORE_URL,
   },
 };
 
@@ -386,6 +387,13 @@ const howtoCursorLd = howToLd(d.jsonLd.howtoCursor, 'cursor');
     </div>
   </section>
 
+  <section class="ig-section" id="guides" aria-labelledby="guides-title">
+    <div class="ig-section__head">
+      <h2 id="guides-title">{d.guidesBlock.title}</h2>
+      <p class="t-dim">{d.guidesBlock.intro} <a href="/guides" data-cta="Browse guides" data-cta-position="guides">{d.guidesBlock.cta}</a></p>
+    </div>
+  </section>
+
   <section class="ig-section" id="privacy" aria-labelledby="privacy-title">
     <div class="ig-section__head">
       <span class="t-eyebrow">{d.privacy.eyebrow}</span>
@@ -420,7 +428,7 @@ const howtoCursorLd = howToLd(d.jsonLd.howtoCursor, 'cursor');
     <p>{d.ctaBand.sub}</p>
     <div class="cta-band__buttons">
       <a class="btn btn--primary btn--lg" href="#picker" data-cta="Pick your assistant" data-cta-position="cta-band">{d.ctaBand.pickCta}</a>
-      <a class="btn btn--secondary btn--lg" href="https://apps.apple.com/app/id6761738170" target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="cta-band"><i class="fa-brands fa-apple" aria-hidden="true"></i> {d.ctaBand.iosCta}</a>
+      <a class="btn btn--secondary btn--lg" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="cta-band"><i class="fa-brands fa-apple" aria-hidden="true"></i> {d.ctaBand.iosCta}</a>
     </div>
     <p class="ig-cta-note">{d.ctaBand.helpIntro} <a href={navUrl(lang, '/support')}>{d.ctaBand.helpLink}</a> · <a href="mailto:support@manilo.app">support@manilo.app</a></p>
   </div>

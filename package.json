@@ -7,7 +7,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/check-meta.mjs dist && node scripts/check-repeats.mjs dist --report-only",
+    "check": "node scripts/check-meta.mjs dist && node scripts/check-repeats.mjs dist --report-only",
     "preview": "astro preview"
   },
   "dependencies": {

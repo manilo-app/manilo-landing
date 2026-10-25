@@ -212,5 +212,10 @@
     "iosCta": "Obtenir l’app iOS",
     "helpIntro": "Un blocage ou un client manquant ?",
     "helpLink": "Centre d’aide"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

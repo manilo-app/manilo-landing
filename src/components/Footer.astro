@@ -36,6 +36,9 @@ const pageLocales = PAGE_LOCALES[path] ?? [DEFAULT_LOCALE];
       <div>
         <h4>{t.footer.developers}</h4>
         <ul>
+          <li><a href="/guides">{t.footerLinks.guides}</a></li>
+          <li><a href="/help">{t.footerLinks.help}</a></li>
+          <li><a href="/import">{t.footerLinks.import}</a></li>
           <li><a href={navUrl(locale, '/api-v1')}>{t.footer.apiRef}</a></li>
           <li><a href={navUrl(locale, '/integrations')}>{t.footer.mcp}</a></li>
         </ul>

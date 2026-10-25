@@ -21,6 +21,7 @@ interface Props {
   js?: string[];
   /** e.g. "noindex, follow" — also suppresses hreflang alternates */
   robots?: string;
+  jsonLd?: object[];
 }
 
 const {
@@ -35,6 +36,7 @@ const {
   css = [],
   js = [],
   robots,
+  jsonLd = [],
 } = Astro.props;
 
 const chrome = getDict<{ skipLink: string; cookies?: { text: string; accept: string; decline: string; privacy: string } }>(locale, 'chrome');
@@ -78,6 +80,7 @@ const bannerData =
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="/assets/site.css" />
 {css.map((href) => <link rel="stylesheet" href={href} />)}
+{jsonLd.map((ld) => <script type="application/ld+json" is:inline set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />)}
 <slot name="head" />
 <script src="/assets/analytics.js" defer is:inline></script>
 </head>

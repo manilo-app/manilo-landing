@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { CHATGPT_APP_URL, DASHBOARD_URL, GITHUB_MCP_URL, MCP_URL, SUPPORT_EMAIL, APP_STORE_URL } from '../consts';
+import { breadcrumbs, organization, person } from '../lib/structured-data';
+
+const title = 'About Manilo (formerly Ledgy)';
+const description = 'Who makes Manilo, the iOS expense tracker formerly called Ledgy, what it costs, where to get it and how to reach support.';
+const path = '/about';
+const jsonLd = [person(), organization(), breadcrumbs([['Home', '/'], ['About', path]])];
+---
+<Base title={title} description={description} path={path} screenLabel="12 About" css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd}>
+<ArticleHero title="About Manilo" lede="Manilo, the iOS expense tracker (formerly Ledgy), is made by Borys Harholinskyi." trail={[['About']]} />
+
+<div class="prose-container">
+  <div class="doc__body article">
+    <section>
+      <h2>What Manilo does</h2>
+      <p>Manilo keeps a record of personal spending in any mix of currencies. The free app covers manual entry, accounts, budgets, receipts and CSV import and export on one device. Manilo Cloud adds AI logging by voice, receipt photo, Apple Watch and Telegram, sync across devices, the web dashboard, and access for AI assistants such as ChatGPT, Claude and Cursor, which can read, add or edit expenses in plain English.</p>
+      <p>Manilo does not link to bank accounts. Statements come in as CSV files in the app or as files you hand to an assistant in a chat.</p>
+    </section>
+
+    <section>
+      <h2>Platform and price</h2>
+      <p>Manilo runs on iPhone, iPad and Apple Watch. It is iOS only; there is no Android app.</p>
+      <p>The app is a free download with no ads. The optional Manilo Cloud subscription costs $5.99/month or $39.99/year and starts with a 7-day free trial. <a href="/help/plans-and-pricing">Plans and pricing</a> lists what each plan includes.</p>
+    </section>
+
+    <section>
+      <h2>Formerly Ledgy</h2>
+      <p>Manilo used to be called Ledgy. Assistants connected through the old api.ledgy.app address keep working, and the Telegram bot still answers as @LedgyBot.</p>
+    </section>
+
+    <section>
+      <h2>Where to find Manilo</h2>
+      <ul>
+        <li><a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="about">Manilo on the App Store</a></li>
+        <li><a href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open Manilo in ChatGPT" data-cta-position="about">Manilo app in ChatGPT</a></li>
+        <li><a href={GITHUB_MCP_URL} target="_blank" rel="noopener noreferrer">Manilo MCP on GitHub</a></li>
+        <li>MCP server for Claude and other assistants: <code>{MCP_URL}</code></li>
+        <li><a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer">Web dashboard</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Support: <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>. Security reports: <a href="mailto:security@manilo.app">security@manilo.app</a>.</p>
+    </section>
+  </div>
+</div>
+</Base>

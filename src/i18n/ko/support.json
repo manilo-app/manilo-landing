@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "지원 — Manilo",
-    "description": "Manilo 도움말. FAQ, 문제 해결, 음성 지출 기록 팁, MCP 연동 지원, 직접 문의.",
+    "description": "Manilo 도움말입니다. 자주 묻는 질문, 문제 해결, 음성 지출 기록 팁, MCP 연동 지원, 직접 문의 방법을 한곳에 모았어요.",
     "ogDescription": "Manilo 도움말: 음성 기록, MCP 연동, 다중 통화, 문의."
   },
   "breadcrumb": {
@@ -29,7 +29,7 @@
       },
       {
         "q": "Android에서도 쓸 수 있나요?",
-        "a": "아니요. Manilo는 출시 시점에 iOS 전용이에요. Android 버전은 로드맵에 있어요. Android 출시 소식을 받고 싶다면 support@manilo.app으로 연락 주세요."
+        "a": "Manilo는 iOS 전용이에요(iPhone, iPad, Apple Watch). 궁금한 점은 support@manilo.app으로 연락 주세요."
       },
       {
         "q": "Manilo에 광고가 나오나요?",

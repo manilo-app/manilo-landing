@@ -264,7 +264,7 @@
       {
         "id": "android",
         "q": "क्या Android वर्ज़न भी है?",
-        "a": "अभी नहीं। फ़िलहाल Manilo सिर्फ़ iOS पर है। Android रोडमैप में है — अपडेट चाहिए तो हमें लिख भेजिए।"
+        "a": "Manilo सिर्फ़ iOS पर है (iPhone, iPad, Apple Watch)।"
       },
       {
         "id": "offline",
@@ -299,5 +299,16 @@
     "sub": "अकेले इस्तेमाल के लिए जो भी चाहिए, Manilo में सब मुफ़्त है। Cloud खोल देता है हर डिवाइस, हर रास्ता, हर शेयर्ड ग्रुप।",
     "download": "App Store से डाउनलोड करें",
     "pricing": "कीमतें देखें"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

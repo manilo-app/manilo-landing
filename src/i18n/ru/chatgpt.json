@@ -139,5 +139,10 @@
     "body1": "Возьмите любой экспорт выписки, который у вас уже есть, подключитесь и отправьте его в чат. Три шага — и можно забыть.",
     "body2Pre": "Manilo делает один независимый разработчик. Если ваш формат выписки его запутал или что-то ещё работает не так, напишите на",
     "body2Post": ". Отзывы действительно определяют, что будет сделано дальше."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

@@ -139,5 +139,10 @@
     "body1": "이미 갖고 있는 내역서 파일 아무거나 들고, 연결하고, 채팅에 올려 보세요. 딱 세 단계, 그다음은 잊으세요.",
     "body2Pre": "Manilo는 1인 인디 개발자가 만들어요. 내역서 형식이 잘 안 되거나 뭔가 이상하다면",
     "body2Post": "으로 메일 주세요. 피드백이 다음에 만들 것을 정말로 정해요."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

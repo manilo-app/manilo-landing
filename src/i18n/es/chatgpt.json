@@ -139,5 +139,10 @@
     "body1": "Toma cualquier exportación de estado de cuenta que ya tengas, conéctate y suéltala en el chat. Tres pasos y nunca más.",
     "body2Pre": "Manilo lo construye un solo desarrollador independiente. Si tu formato de estado de cuenta lo hace tropezar, o si algo más no se siente bien, escribe a",
     "body2Post": ". Los comentarios sí definen lo que se construye después."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

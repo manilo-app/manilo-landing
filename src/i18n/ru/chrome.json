@@ -36,5 +36,10 @@
     "accept": "Принять",
     "decline": "Отклонить",
     "privacy": "Политика конфиденциальности"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

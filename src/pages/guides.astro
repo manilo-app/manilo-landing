@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { GUIDE_TOPICS, TOPIC_LABELS } from '../data/guides';
+import { breadcrumbs, collectionPage } from '../lib/structured-data';
+
+const title = 'Guides – Manilo';
+const description = 'Guides to tracking expenses with ChatGPT or Claude, importing bank statements by chat and keeping money data private, with Manilo for iPhone.';
+const path = '/guides';
+
+const guides = (await getCollection('guides')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const groups = GUIDE_TOPICS.map((topic) => ({ topic, guides: guides.filter((g) => g.data.topics[0] === topic) })).filter((g) => g.guides.length > 0);
+
+const jsonLd = [
+  collectionPage({ title, description, path, items: guides.map((g) => ({ name: g.data.title, path: `/guides/${g.id}` })) }),
+  breadcrumbs([['Home', '/'], ['Guides', path]]),
+];
+---
+<Base title={title} description={description} path={path} screenLabel="10 Guides" css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd} robots={guides.length ? undefined : 'noindex, follow'}>
+<ArticleHero title="Guides" lede={description} trail={[['Guides']]} />
+
+<div class="prose-container">
+  <div class="doc__body article">
+    {groups.map(({ topic, guides }) => (
+      <section>
+        <h2>{TOPIC_LABELS[topic]}</h2>
+        <ul class="hub-list">
+          {guides.map((g) => <li><a href={`/guides/${g.id}`}><strong>{g.data.title}</strong><span>{g.data.description}</span></a></li>)}
+        </ul>
+      </section>
+    ))}
+    {guides.length === 0 && <p>The first guides are on their way. Until then, the <a href="/support">support page</a> answers common questions.</p>}
+  </div>
+</div>
+</Base>

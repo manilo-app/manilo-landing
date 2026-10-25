@@ -32,5 +32,10 @@
     "accept": "Kabul et",
     "decline": "Reddet",
     "privacy": "Gizlilik Politikası"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

@@ -139,5 +139,10 @@
     "body1": "Prendi un’esportazione di estratto conto che hai già, collegati e caricala nella chat. Tre passaggi, e poi mai più.",
     "body2Pre": "Manilo è sviluppato da un singolo sviluppatore indipendente. Se il formato del tuo estratto conto lo mette in difficoltà, o se qualcosa non ti torna, scrivi a",
     "body2Post": ". I feedback influenzano davvero ciò che costruiremo dopo."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

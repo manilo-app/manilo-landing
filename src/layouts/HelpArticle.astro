@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from './Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { APP_STORE_URL } from '../consts';
+import { article, breadcrumbs } from '../lib/structured-data';
+
+interface Props {
+  entry: CollectionEntry<'help'>;
+}
+
+const { entry } = Astro.props;
+const { title, description, updated } = entry.data;
+const path = `/help/${entry.id}`;
+
+const jsonLd = [
+  article('TechArticle', { title, description, path, updated }),
+  breadcrumbs([['Home', '/'], ['Help', '/help'], [title, path]]),
+];
+---
+<Base title={title} description={description} path={path} ogType="article" screenLabel={`11 Help ${entry.id}`} css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd}>
+<ArticleHero title={title} lede={description} trail={[['Help', '/help']]} updated={updated} />
+
+<div class="prose-container">
+  <article class="doc__body article">
+    <slot />
+    <p class="article-meta"><a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="help">Get Manilo on the App Store</a></p>
+  </article>
+</div>
+</Base>

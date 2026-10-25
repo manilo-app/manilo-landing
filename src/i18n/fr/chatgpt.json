@@ -139,5 +139,10 @@
     "body1": "Prenez n’importe quel export de relevé que vous avez déjà, connectez-vous et déposez-le dans le chat. Trois étapes, et plus jamais.",
     "body2Pre": "Manilo est développé par un développeur indépendant. Si votre format de relevé le met en difficulté, ou si quelque chose ne va pas, écrivez à",
     "body2Post": ". Vos retours façonnent vraiment la suite."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

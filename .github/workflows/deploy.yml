@@ -20,8 +20,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Build with Astro
         uses: withastro/action@v6
+        with:
+          build-cmd: npm run build
 
   deploy:
     needs: build
@@ -30,6 +34,23 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Save live sitemap
+        run: curl -fsS https://manilo.app/sitemap.xml -o "$RUNNER_TEMP/old-sitemap.xml" || true
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        continue-on-error: true
+        with:
+          node-version: 22
+      - name: Submit changed URLs to IndexNow
+        continue-on-error: true
+        run: |
+          npm ci && npx astro build
+          KEY_FILE=$(ls public/*.txt | grep -E '/[0-9a-f]{32}\.txt$' | head -1)
+          OLD_SITEMAP="$RUNNER_TEMP/old-sitemap.xml" INDEXNOW_KEY=$(basename "$KEY_FILE" .txt) node scripts/indexnow.mjs

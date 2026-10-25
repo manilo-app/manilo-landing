@@ -264,7 +264,7 @@
       {
         "id": "android",
         "q": "Existe-t-il une version Android ?",
-        "a": "Pas encore. Manilo est aujourd’hui réservé à iOS. Android est sur la feuille de route — écrivez-nous si vous voulez qu’on vous prévienne."
+        "a": "Manilo est réservé à iOS (iPhone, iPad, Apple Watch)."
       },
       {
         "id": "offline",
@@ -299,5 +299,16 @@
     "sub": "Manilo est gratuit pour tout ce qu’il vous faut en solo. Cloud débloque chaque appareil, chaque canal de capture, chaque groupe partagé.",
     "download": "Télécharger dans l’App Store",
     "pricing": "Voir les tarifs"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

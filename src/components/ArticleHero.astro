@@ -1,0 +1,35 @@
+---
+import { isoDate } from '../lib/structured-data';
+
+interface Props {
+  title: string;
+  lede: string;
+  trail: [name: string, href?: string][];
+  /** Shows the byline when set */
+  updated?: Date;
+}
+
+const { title, lede, trail, updated } = Astro.props;
+const updatedText = updated?.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<section class="doc-hero article-hero">
+  <div class="prose-container">
+    <nav class="breadcrumb t-eyebrow" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      {trail.map(([name, href]) => (
+        <>
+          <span aria-hidden="true">/</span>
+          {href ? <a href={href}>{name}</a> : <span>{name}</span>}
+        </>
+      ))}
+    </nav>
+    <h1>{title}</h1>
+    <p class="article-lede">{lede}</p>
+    {updated && (
+      <p class="doc-meta article-meta">
+        <span>By <a href="/about">Borys Harholinskyi</a> · Updated <time datetime={isoDate(updated)}>{updatedText}</time></span>
+        <slot />
+      </p>
+    )}
+  </div>
+</section>

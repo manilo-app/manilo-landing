@@ -36,5 +36,10 @@
     "accept": "स्वीकार करें",
     "decline": "मना करें",
     "privacy": "प्राइवेसी पॉलिसी"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

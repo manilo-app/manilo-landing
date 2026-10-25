@@ -36,5 +36,10 @@
     "accept": "Прийняти",
     "decline": "Відхилити",
     "privacy": "Політика конфіденційності"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

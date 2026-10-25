@@ -32,5 +32,10 @@
     "accept": "Aceitar",
     "decline": "Recusar",
     "privacy": "Política de Privacidade"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "サポート — Manilo",
-    "description": "Maniloのヘルプ。よくある質問、トラブルシューティング、音声での支出記録のコツ、MCP連携のサポート、お問い合わせ窓口。",
+    "description": "Maniloのヘルプ。よくある質問、トラブルシューティング、音声での支出記録のコツ、MCP連携のサポート、お問い合わせ窓口をまとめています。",
     "ogDescription": "Maniloのヘルプ: 音声での記録、MCP連携、マルチ通貨、お問い合わせ。"
   },
   "breadcrumb": {
@@ -29,7 +29,7 @@
       },
       {
         "q": "ManiloはAndroidで使えますか？",
-        "a": "いいえ。現時点でManiloはiOS専用です。Android版はロードマップに入っています。リリース時のお知らせを希望する方は、support@manilo.app までご連絡ください。"
+        "a": "ManiloはiOS専用です（iPhone、iPad、Apple Watch）。 ご質問は support@manilo.app までご連絡ください。"
       },
       {
         "q": "Maniloに広告は表示されますか？",

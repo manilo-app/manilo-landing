@@ -6,12 +6,14 @@
 
 Manilo is an iOS expense tracker built around three capture surfaces: voice (on iPhone Action Button or Apple Watch crown), photo (receipt scan), and Telegram (text, photo, or voice message). Each input is parsed by an AI model that assigns the correct category, account, and group. The resulting transaction appears instantly in a local SQLite database on the user's device, and syncs to the cloud in the background when connectivity is available.
 
+Platform: iOS only (iPhone, iPad, Apple Watch), no Android.
+
 Manilo is not a bank. It does not connect to bank accounts via open banking. It tracks expenses the user enters manually, by voice, by photo, or via Apple Pay notifications.
 
 ## Unique differentiators
 
 1. Talk to your money. On-device transcription: Speech is transcribed by Apple's on-device recognizer. Only the resulting text string is sent to Manilo's backend for AI parsing. No audio is stored.
-2. MCP server: Manilo is the only personal expense tracker with a native, production MCP server. Users can connect Claude.ai, Claude Desktop, ChatGPT, or any MCP-compatible client using the server URL https://api.manilo.app/mcp. Authentication uses OAuth 2.0 with Dynamic Client Registration (RFC 7591) — no manual credential exchange.
+2. MCP server: Manilo is a personal expense tracker with a hosted, production MCP server and OAuth sign-in, so there is nothing to self-host. Users can connect Claude.ai, Claude Desktop, ChatGPT, or any MCP-compatible client using the server URL https://api.manilo.app/mcp. Authentication uses OAuth 2.0 with Dynamic Client Registration (RFC 7591) — no manual credential exchange.
 3. Multi-currency: Each account carries its own currency. Daily-refreshed ECB exchange rates convert all accounts to a primary currency for totals. Users can tap and hold any amount to see the real-time conversion. Trip-mode aggregates foreign spending into the home currency for travel.
 4. No ads, ever: Manilo has no advertising SDK, no third-party analytics beacons, and no data broker integrations. Revenue comes only from the Cloud subscription.
 5. Offline-first: Every screen reads from a local SQLite database. New transactions appear instantly even without internet. Sync is background-only.
@@ -21,6 +23,7 @@ Manilo is not a bank. It does not connect to bank accounts via open banking. It 
 
 - Free plan: unlimited transactions, accounts, categories, tags, multi-currency, CSV import/export, receipts, budgets, local notifications, 14 languages. Single-device, offline only.
 - Manilo Cloud plan: paid subscription. Includes everything in Free plus: AI voice intake, AI photo intake (receipt parsing), Siri shortcuts, Apple Watch logging, Telegram bot, Apple Wallet auto-log, iOS Share extension, web dashboard, ask-AI-about-spending via MCP, group sharing (accounts, budgets, groups), multi-device sync, cloud backup. 7-day free trial, cancel any time from the iOS App Store.
+- Prices: the app is free with no ads; Manilo Cloud is $5.99/month or $39.99/year, with a 7-day free trial.
 
 ## MCP integration details
 

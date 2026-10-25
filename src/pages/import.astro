@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { BANKS } from '../data/banks';
+import { breadcrumbs, collectionPage } from '../lib/structured-data';
+
+const title = 'Bank statement import guides by bank – Manilo';
+const description = 'Pick your bank to see where its PDF or CSV statement lives and how to import it into Manilo by chat in ChatGPT or Claude, with no bank login.';
+const path = '/import';
+
+const jsonLd = [
+  collectionPage({ title, description, path, items: BANKS.map((b) => ({ name: b.name, path: `/import/${b.slug}` })) }),
+  breadcrumbs([['Home', '/'], ['Import', path]]),
+];
+---
+<Base title={title} description={description} path={path} screenLabel="09 Import" css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd}>
+<ArticleHero title="Import a statement from your bank" lede={description} trail={[['Import']]} />
+
+<div class="prose-container">
+  <div class="doc__body article">
+    <ul class="hub-list">
+      {BANKS.map((b) => <li><a href={`/import/${b.slug}`}><strong>{b.name}</strong><span>{b.country}</span></a></li>)}
+    </ul>
+    <h2>Bank not on the list?</h2>
+    <p>Any bank that lets you download a statement works too. Save the PDF or CSV file, then follow <a href="/help/import-a-statement-by-chat">importing a statement by chat</a>.</p>
+  </div>
+</div>
+</Base>

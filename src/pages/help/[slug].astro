@@ -1,0 +1,13 @@
+---
+import { getCollection, render } from 'astro:content';
+import HelpArticle from '../../layouts/HelpArticle.astro';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('help');
+  return articles.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<HelpArticle entry={entry}><Content /></HelpArticle>

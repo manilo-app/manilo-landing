@@ -36,5 +36,10 @@
     "accept": "동의",
     "decline": "거부",
     "privacy": "개인정보 처리방침"
+  },
+  "footerLinks": {
+    "guides": "Guides",
+    "help": "Help articles",
+    "import": "Import from your bank"
   }
 }

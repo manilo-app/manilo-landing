@@ -264,7 +264,7 @@
       {
         "id": "android",
         "q": "Android 버전도 있나요?",
-        "a": "아직은요. 지금 Manilo는 iOS 전용이에요. Android는 로드맵에 있어요 — 출시 소식을 받고 싶다면 연락 주세요."
+        "a": "Manilo는 iOS 전용이에요(iPhone, iPad, Apple Watch)."
       },
       {
         "id": "offline",
@@ -299,5 +299,16 @@
     "sub": "혼자 쓰는 데 필요한 기능은 전부 무료예요. Cloud를 구독하면 모든 기기, 모든 기록 채널, 모든 공유 그룹이 열려요.",
     "download": "App Store에서 다운로드",
     "pricing": "가격 보기"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

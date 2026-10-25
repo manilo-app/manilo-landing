@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Support — Manilo",
+    "title": "Support for the Manilo expense tracker – Manilo",
     "description": "Get help with Manilo. FAQs, troubleshooting, voice expense logging tips, MCP integration support, and direct contact.",
     "ogDescription": "Help with Manilo: voice logging, MCP integration, multi-currency, and contact."
   },
@@ -29,7 +29,7 @@
       },
       {
         "q": "Is Manilo available on Android?",
-        "a": "No. Manilo is iOS-only at launch. An Android version is on the roadmap. Contact support@manilo.app if you want to be notified when Android becomes available."
+        "a": "Manilo is iOS only (iPhone, iPad, Apple Watch). Contact support@manilo.app with any questions."
       },
       {
         "q": "Does Manilo show ads?",

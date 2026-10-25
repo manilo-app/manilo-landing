@@ -139,5 +139,10 @@
     "body1": "Elinde olan herhangi bir ekstre dosyasını al, bağlan ve sohbete bırak. Üç adım, sonra bir daha uğraşmak yok.",
     "body2Pre": "Manilo'yu tek başına bir bağımsız geliştirici yapıyor. Ekstre formatın takılırsa ya da bir şey ters gelirse şu adrese yaz:",
     "body2Post": ". Geri bildirimler bundan sonra ne yapılacağını gerçekten belirliyor."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

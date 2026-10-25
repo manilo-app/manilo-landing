@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import { navUrl, type Locale } from '../../i18n/config';
 import { getDict } from '../../i18n';
+import { APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL } from '../../consts';
+import { BANKS } from '../../data/banks';
 
 interface Props {
   lang: Locale;
@@ -14,15 +16,15 @@ const appLd = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
   name: 'Manilo',
-  alternateName: d.jsonLd.appAlternateName,
+  alternateName: [d.jsonLd.appAlternateName, 'Ledgy'],
   operatingSystem: 'iOS 15.0',
   applicationCategory: 'FinanceApplication',
   applicationSubCategory: 'BudgetingApplication',
   description: d.jsonLd.appDescription,
-  downloadUrl: 'https://apps.apple.com/app/id6761738170',
-  installUrl: 'https://apps.apple.com/app/id6761738170',
+  downloadUrl: APP_STORE_URL,
+  installUrl: APP_STORE_URL,
   url: 'https://manilo.app/',
-  softwareVersion: '1.0.1',
+  softwareVersion: '1.1.10',
   datePublished: '2026-05-19',
   inLanguage: ['en', 'de', 'fr', 'it', 'pl', 'uk', 'es', 'hi', 'ja', 'ko', 'pt', 'ru', 'tr', 'zh'],
   screenshot: [
@@ -32,8 +34,9 @@ const appLd = {
     'https://manilo.app/assets/screens/web-dash.webp',
   ],
   featureList: d.jsonLd.featureList,
-  offers: {
+  offers: [{
     '@type': 'Offer',
+    name: 'Manilo app',
     price: '0',
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
@@ -46,7 +49,18 @@ const appLd = {
       { '@type': 'Country', name: 'FR' },
       { '@type': 'Country', name: 'IT' },
     ],
-  },
+  }, {
+    '@type': 'Offer',
+    name: 'Manilo Cloud',
+    description: '7-day free trial',
+    price: '5.99',
+    priceCurrency: 'USD',
+    priceSpecification: [
+      { '@type': 'UnitPriceSpecification', price: '5.99', priceCurrency: 'USD', billingDuration: 'P1M' },
+      { '@type': 'UnitPriceSpecification', price: '39.99', priceCurrency: 'USD', billingDuration: 'P1Y' },
+    ],
+    availability: 'https://schema.org/InStock',
+  }],
   publisher: {
     '@type': 'Organization',
     name: 'Manilo',
@@ -84,7 +98,8 @@ const orgLd = {
     email: 'support@manilo.app',
     availableLanguage: ['English'],
   },
-  sameAs: ['https://apps.apple.com/app/id6761738170'],
+  alternateName: 'Ledgy',
+  sameAs: [APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL],
 };
 
 const websiteLd = {
@@ -143,13 +158,21 @@ const faqLd = {
       </span>
       <h1 class="gradient-text">{d.hero.title}</h1>
       <p class="hero__sub">{d.hero.sub}</p>
+      <p class="hero__sub"><a href="/about">{d.extras.formerly}</a></p>
       <div class="hero__cta-row">
         <div class="hero__cta">
-          <a class="btn btn--primary btn--lg" href="https://apps.apple.com/app/id6761738170" target="_blank" rel="noopener noreferrer" data-cta="Download on App Store" data-cta-position="hero">
+          <a class="btn btn--primary btn--lg" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Download on App Store" data-cta-position="hero">
             <i class="fa-brands fa-apple" aria-hidden="true"></i>
             {d.hero.downloadCta}
           </a>
           <span class="hero__cta-meta">{d.hero.downloadMeta}</span>
+        </div>
+        <div class="hero__cta">
+          <a class="btn btn--secondary btn--lg" href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open in ChatGPT" data-cta-position="hero">
+            <i class="fa-solid fa-comments" aria-hidden="true"></i>
+            {d.extras.openInChatgpt}
+          </a>
+          <span class="hero__cta-meta">{d.extras.openInChatgptMeta}</span>
         </div>
         <div class="hero__cta">
           <a class="btn btn--secondary btn--lg" href="https://dashboard.manilo.app/upgrade" target="_blank" rel="noopener noreferrer" data-cta="See pricing" data-cta-position="hero">{d.hero.pricingCta}</a>
@@ -572,6 +595,20 @@ const faqLd = {
 </section>
 
 <!-- ===== FAQ ===== -->
+<!-- ===== Import and ChatGPT ===== -->
+<section class="section--tight">
+  <div class="container">
+    <h2>{d.extras.importTitle}</h2>
+    <p>{d.extras.importSub}</p>
+    <p>
+      {BANKS.slice(0, 4).map((b) => <><a href={`/import/${b.slug}`}>{b.name}</a>{' · '}</>)}<a href="/import" data-cta="All bank import guides" data-cta-position="import-block">{d.extras.importCta}</a>
+    </p>
+    <h2>{d.extras.connectTitle}</h2>
+    <p>{d.extras.connectSub}</p>
+    <p><a class="btn btn--secondary" href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open in ChatGPT" data-cta-position="connect-block">{d.extras.connectCta}</a></p>
+  </div>
+</section>
+
 <section class="section faq">
   <div class="container container-narrow">
     <div class="section__head">
@@ -596,7 +633,7 @@ const faqLd = {
     <h2>{d.ctaBand.title}</h2>
     <p>{d.ctaBand.sub}</p>
     <div class="cta-band__buttons">
-      <a class="btn btn--primary btn--lg" href="https://apps.apple.com/app/id6761738170" target="_blank" rel="noopener noreferrer" data-cta="Download on App Store" data-cta-position="footer-cta">
+      <a class="btn btn--primary btn--lg" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Download on App Store" data-cta-position="footer-cta">
         <i class="fa-brands fa-apple" aria-hidden="true"></i>
         {d.ctaBand.download}
       </a>

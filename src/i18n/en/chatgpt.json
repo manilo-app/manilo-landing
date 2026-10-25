@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "ChatGPT Expense Tracker: Import Bank Statements | Manilo",
+    "title": "Import bank statements by chat in ChatGPT or Claude – Manilo",
     "description": "Drop a bank statement into ChatGPT or Claude and get categorized expenses plus a live dashboard. Connect Manilo in three steps. 7-day free trial, no ads.",
     "ogTitle": "Manilo + ChatGPT: import bank statements by chat",
     "ogDescription": "Upload a statement into ChatGPT or Claude. Manilo turns it into categorized expenses and a live dashboard. Free iOS app, no ads. 7-day free trial for the AI connection.",
@@ -143,5 +143,10 @@
     "body1": "Grab any statement export you already have, connect, and drop it into the chat. Three steps, then never again.",
     "body2Pre": "Manilo is built by one indie developer. If your statement format trips it up, or anything else feels off, email",
     "body2Post": ". Feedback genuinely shapes what gets built next."
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

@@ -212,5 +212,10 @@
     "iosCta": "iOS uygulamasını indir",
     "helpIntro": "Takıldın mı ya da istemcin listede yok mu?",
     "helpLink": "Yardım merkezi"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

@@ -1,0 +1,45 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { breadcrumbs, collectionPage } from '../lib/structured-data';
+
+const SECTION_LABELS: Record<CollectionEntry<'help'>['data']['section'], string> = {
+  connect: 'Connect an assistant',
+  import: 'Import statements',
+  plans: 'Plans and pricing',
+  privacy: 'Privacy and your data',
+  capture: 'Logging expenses',
+};
+
+const title = 'Help – Manilo';
+const description = 'How Manilo works: connecting ChatGPT or Claude, importing a bank statement by chat, plans and pricing, privacy, and logging expenses on iPhone.';
+const path = '/help';
+
+const articles = (await getCollection('help')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const groups = Object.entries(SECTION_LABELS)
+  .map(([section, label]) => ({ label, articles: articles.filter((a) => a.data.section === section) }))
+  .filter((g) => g.articles.length > 0);
+
+const jsonLd = [
+  collectionPage({ title, description, path, items: articles.map((a) => ({ name: a.data.title, path: `/help/${a.id}` })) }),
+  breadcrumbs([['Home', '/'], ['Help', path]]),
+];
+---
+<Base title={title} description={description} path={path} screenLabel="11 Help" css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd} robots={articles.length ? undefined : 'noindex, follow'}>
+<ArticleHero title="Help" lede={description} trail={[['Help']]} />
+
+<div class="prose-container">
+  <div class="doc__body article">
+    {groups.map(({ label, articles }) => (
+      <section>
+        <h2>{label}</h2>
+        <ul class="hub-list">
+          {articles.map((a) => <li><a href={`/help/${a.id}`}><strong>{a.data.title}</strong><span>{a.data.description}</span></a></li>)}
+        </ul>
+      </section>
+    ))}
+    <p>Anything else, including billing and troubleshooting, is on the <a href="/support">support page</a>, along with the support email.</p>
+  </div>
+</div>
+</Base>

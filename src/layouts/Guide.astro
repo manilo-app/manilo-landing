@@ -1,0 +1,74 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from './Base.astro';
+import ArticleHero from '../components/ArticleHero.astro';
+import { CHATGPT_APP_URL, APP_STORE_URL } from '../consts';
+import { ASSISTANT_TOPICS, TOPIC_LABELS, relatedGuides } from '../data/guides';
+import { article, breadcrumbs, faqAnswerHtml, faqPage } from '../lib/structured-data';
+
+interface Props {
+  entry: CollectionEntry<'guides'>;
+}
+
+const { entry } = Astro.props;
+const { title, description, updated, topics, plan, faq } = entry.data;
+const path = `/guides/${entry.id}`;
+const related = relatedGuides(entry.id, await getCollection('guides'));
+const forAssistant = topics.some((t) => ASSISTANT_TOPICS.includes(t));
+const appStore = APP_STORE_URL;
+const planLabel = { free: 'Free plan', cloud: 'Manilo Cloud', 'free-cloud': 'Free plan and Manilo Cloud' }[plan];
+
+const jsonLd = [
+  article('Article', { title, description, path, updated }),
+  breadcrumbs([['Home', '/'], ['Guides', '/guides'], [title, path]]),
+  ...(faq ? [faqPage(faq)] : []),
+];
+---
+<Base title={title} description={description} path={path} ogType="article" screenLabel={`10 Guide ${entry.id}`} css={['/assets/doc.css', '/assets/article.css']} jsonLd={jsonLd}>
+<ArticleHero title={title} lede={description} trail={[['Guides', '/guides'], [TOPIC_LABELS[topics[0]]]]} updated={updated}>
+  <span>{planLabel}</span>
+</ArticleHero>
+
+<div class="prose-container">
+  <article class="doc__body article">
+    <slot />
+
+    {faq && (
+      <section id="faq">
+        <h2>Questions</h2>
+        {faq.map((f) => (
+          <>
+            <h3>{f.q}</h3>
+            <p set:html={faqAnswerHtml(f.a)} />
+          </>
+        ))}
+      </section>
+    )}
+
+    <section class="guide-cta glass-flat">
+      <h2>Get Manilo</h2>
+      <div class="guide-cta__buttons">
+        {forAssistant ? (
+          <>
+            <a class="btn btn--primary" href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open Manilo in ChatGPT" data-cta-position="guide">Open Manilo in ChatGPT</a>
+            <a class="btn btn--secondary" href={appStore} target="_blank" rel="noopener noreferrer" aria-label="Manilo on the App Store for iPhone, iPad and Apple Watch" data-cta="Get the iOS app" data-cta-position="guide"><i class="fa-brands fa-apple" aria-hidden="true"></i> iPhone, iPad, Apple Watch</a>
+          </>
+        ) : (
+          <a class="btn btn--primary" href={appStore} target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="guide"><i class="fa-brands fa-apple" aria-hidden="true"></i> Download on the App Store</a>
+        )}
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <nav class="related" aria-label="More guides">
+        <h2>More guides</h2>
+        <ul class="hub-list">
+          {related.map((g) => (
+            <li><a href={`/guides/${g.id}`}><strong>{g.data.title}</strong><span>{g.data.description}</span></a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </article>
+</div>
+</Base>

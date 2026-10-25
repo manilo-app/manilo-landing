@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Manilo — wielowalutowa aplikacja do śledzenia wydatków na iOS",
+    "title": "Manilo – wielowalutowa aplikacja do wydatków na iOS",
     "description": "Wielowalutowy tracker wydatków na iOS. Zapisuj głosem lub zdjęciem paragonu, bez reklam. Działa z Claude i ChatGPT przez MCP. Za darmo w App Store.",
     "ogDescription": "Zapisuj każdy wydatek w dowolnej walucie. Za darmo, bez reklam. Rozmawiaj z Manilo z poziomu Claude, ChatGPT i dowolnego asystenta AI przez MCP.",
     "keywords": "śledzenie wydatków, aplikacja do śledzenia wydatków, aplikacja do wydatków iphone, kontrola wydatków, wydatki głosem, wielowalutowy tracker wydatków, tracker wydatków bez reklam, wydatki Apple Watch, MCP tracker wydatków, aplikacja do budżetu domowego",
     "ogImageAlt": "Manilo — wielowalutowa aplikacja do śledzenia wydatków na iOS",
-    "twitterTitle": "Manilo — wielowalutowa aplikacja do śledzenia wydatków na iOS",
+    "twitterTitle": "Manilo – wielowalutowa aplikacja do wydatków na iOS",
     "twitterDescription": "Zapisuj każdy wydatek w dowolnej walucie. Za darmo, bez reklam. Działa z Claude, ChatGPT i dowolnym AI przez MCP."
   },
   "jsonLd": {
@@ -264,7 +264,7 @@
       {
         "id": "android",
         "q": "Czy jest wersja na Androida?",
-        "a": "Jeszcze nie. Manilo działa dziś tylko na iOS. Android jest w planach — napisz do nas, a damy Ci znać, gdy się pojawi."
+        "a": "Manilo działa tylko na iOS (iPhone, iPad, Apple Watch)."
       },
       {
         "id": "offline",
@@ -299,5 +299,16 @@
     "sub": "Wszystko do osobistego śledzenia wydatków — za darmo. Cloud odblokowuje każde urządzenie, każdy kanał zapisu i każdą wspólną grupę.",
     "download": "Pobierz w App Store",
     "pricing": "Zobacz cennik"
+  },
+  "extras": {
+    "openInChatgpt": "Open in ChatGPT",
+    "openInChatgptMeta": "Opens the Manilo app in ChatGPT",
+    "formerly": "Manilo, the iOS expense tracker (formerly Ledgy)",
+    "importTitle": "Import from your bank",
+    "importSub": "Export a statement from your bank as PDF or CSV and hand it to ChatGPT or Claude. Manilo turns it into categorized expenses.",
+    "importCta": "All bank import guides",
+    "connectTitle": "Connect to ChatGPT",
+    "connectSub": "Open the Manilo app inside ChatGPT, sign in once, and ask about your spending in plain words.",
+    "connectCta": "Open Manilo in ChatGPT"
   }
 }

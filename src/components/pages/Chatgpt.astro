@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { navUrl, type Locale } from '../../i18n/config';
 import { getDict } from '../../i18n';
+import { APP_STORE_URL } from '../../consts';
 import { BANKS } from '../../data/banks';
 
 interface Props {
@@ -36,7 +37,7 @@ const articleLd = {
     name: 'Manilo',
     operatingSystem: 'iOS 15+',
     applicationCategory: 'FinanceApplication',
-    url: 'https://apps.apple.com/app/id6761738170',
+    url: APP_STORE_URL,
   },
 };
 
@@ -181,13 +182,18 @@ const faqLd = {
       ))}
     </section>
 
+    <section id="guides">
+      <h2>{d.guidesBlock.title}</h2>
+      <p>{d.guidesBlock.intro} <a href="/guides" data-cta="Browse guides" data-cta-position="guides">{d.guidesBlock.cta}</a></p>
+    </section>
+
     <section id="closing">
       <h2 data-num="05">{d.closing.title}</h2>
       <p>{d.closing.body1}</p>
       <p>{d.closing.body2Pre} <a href="mailto:support@manilo.app">support@manilo.app</a>{d.closing.body2Post}</p>
       <div class="cg-hero-ctas">
         <a class="btn btn--primary" href={navUrl(lang, '/integrations') + '#chatgpt'} data-cta="Connect ChatGPT" data-cta-position="closing">{d.ctas.connectChatgpt}</a>
-        <a class="btn btn--secondary" href="https://apps.apple.com/app/id6761738170" target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="closing"><i class="fa-brands fa-apple" aria-hidden="true"></i> {d.ctas.getIosApp}</a>
+        <a class="btn btn--secondary" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-cta="Get the iOS app" data-cta-position="closing"><i class="fa-brands fa-apple" aria-hidden="true"></i> {d.ctas.getIosApp}</a>
       </div>
     </section>
   </article>

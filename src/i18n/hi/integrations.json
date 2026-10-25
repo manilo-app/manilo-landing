@@ -212,5 +212,10 @@
     "iosCta": "iOS ऐप पाएँ",
     "helpIntro": "अटक गए या आपका क्लाइंट लिस्ट में नहीं?",
     "helpLink": "हेल्प सेंटर"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "Step-by-step answers for importing statements and asking an assistant about your money.",
+    "cta": "Browse all guides"
   }
 }

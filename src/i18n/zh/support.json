@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "支持 — Manilo",
-    "description": "获取 Manilo 使用帮助。常见问题、故障排查、语音记账技巧、MCP 集成支持，以及直接联系我们的方式。",
+    "description": "获取 Manilo 使用帮助。常见问题、故障排查、语音记账技巧、MCP 集成支持，以及直接联系我们的方式，都在这里，遇到任何问题都可以先来这里查阅，也可以直接给我们写信。",
     "ogDescription": "Manilo 使用帮助：语音记账、MCP 集成、多币种，以及联系方式。"
   },
   "breadcrumb": {
@@ -29,7 +29,7 @@
       },
       {
         "q": "Manilo 有 Android 版吗？",
-        "a": "没有。Manilo 首发阶段仅支持 iOS。Android 版已列入计划。如果希望 Android 版上线时收到通知，请联系 support@manilo.app。"
+        "a": "Manilo 仅支持 iOS（iPhone、iPad、Apple Watch）。 如有疑问，请联系 support@manilo.app。"
       },
       {
         "q": "Manilo 会显示广告吗？",

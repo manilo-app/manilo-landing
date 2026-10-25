@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "API v1 Reference — Manilo for Developers",
-    "description": "Manilo REST API v1 reference. Authenticate with a Personal Access Token and manage accounts, categories, budgets, groups, and transactions over HTTPS. Built for developers and AI agents via MCP.",
+    "description": "Manilo REST API v1 reference. Authenticate with a Personal Access Token and manage accounts, categories, budgets, groups and transactions over HTTPS.",
     "ogDescription": "REST API for Manilo. PAT auth, manage accounts/categories/budgets/groups/transactions. Built for devs and AI agents via MCP.",
     "twitterTitle": "API v1 Reference — Manilo for Developers",
     "twitterDescription": "REST API for Manilo. PAT auth. Built for devs and AI agents via MCP."

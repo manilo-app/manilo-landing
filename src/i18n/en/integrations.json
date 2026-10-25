@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "Connect Manilo to ChatGPT, Claude & Cursor — MCP Expense Tracker",
+    "title": "Connect ChatGPT, Claude or Cursor to your expenses – Manilo",
     "description": "Manilo is the expense tracker with a native MCP server. Connect ChatGPT or Cursor in one click, Claude or any MCP client with a copy-paste URL. ~1 minute setup.",
     "ogDescription": "Pick your AI assistant and connect Manilo in about a minute — one click for ChatGPT and Cursor, a copy-paste MCP URL for Claude and every other client.",
     "keywords": "mcp expense tracker, connect manilo to chatgpt, claude expense tracker, cursor mcp server, mcp server setup, model context protocol finance, ai expense logger, log expenses from claude",
-    "twitterTitle": "Connect Manilo to ChatGPT, Claude & Cursor — MCP Expense Tracker",
+    "twitterTitle": "Connect ChatGPT, Claude or Cursor to your expenses – Manilo",
     "twitterDescription": "The expense tracker with a native MCP server. Pick your assistant, connect in about a minute, then just ask about your money."
   },
   "jsonLd": {
@@ -284,7 +284,7 @@
       },
       "password": {
         "title": "Your password stays yours",
-        "body": "You sign in on Manilo's own consent page with Apple, Google, or email. The assistant never sees your password."
+        "body": "You sign in with Apple, Google or email on a page Manilo hosts, so your password is never shared with the assistant."
       },
       "disconnect": {
         "title": "Disconnect any time",
@@ -305,6 +305,11 @@
   },
   "banks": {
     "title": "Import from your bank",
-    "intro": "Step-by-step guides for downloading a statement and importing it into ChatGPT or Claude:"
+    "intro": "Pick your bank to see where to download its statement and how to bring it into ChatGPT or Claude:"
+  },
+  "guidesBlock": {
+    "title": "Guides",
+    "intro": "How-to guides for connecting Claude, Cursor or ChatGPT and asking about your spending.",
+    "cta": "Browse all guides"
   }
 }
