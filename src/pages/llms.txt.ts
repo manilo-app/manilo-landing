@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { SITE, APP_STORE_URL, APP_STORE_ID, CHATGPT_APP_URL, DASHBOARD_URL, MCP_URL } from '../consts';
+import { SITE, APP_STORE_URL, APP_STORE_ID, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, DASHBOARD_URL, MCP_URL } from '../consts';
 import { BANKS } from '../data/banks';
 
 const page = (name: string, url: string, note: string) => `- [${name}](${url}): ${note}`;
@@ -19,6 +19,7 @@ export const GET: APIRoute = async () => {
 - Platform: iOS 15+. iOS only (iPhone, iPad, Apple Watch); no Android
 - Price: free app with no ads; optional Manilo Cloud subscription at $5.99/month or $39.99/year, 7-day free trial
 - ChatGPT app: ${CHATGPT_APP_URL}
+- Claude connector: ${CLAUDE_CONNECTOR_URL}
 - Voice logging: on-device speech (Apple Speech framework); only resulting text sent to server
 - Multi-currency: daily-refreshed ECB FX rates, per-account currency, primary currency conversion
 - MCP server URL: ${MCP_URL} (OAuth 2.0 / RFC 7591 Dynamic Client Registration)
@@ -31,7 +32,7 @@ export const GET: APIRoute = async () => {
 
 ${page('Home', `${SITE}/`, 'overview, features, capture surfaces, MCP, FAQ')}
 ${page('Plans & upgrade', `${DASHBOARD_URL}/upgrade`, 'plan selector and web checkout (on the dashboard)')}
-${page('Integrations / MCP', `${SITE}/integrations`, 'pick your assistant (ChatGPT, Claude, Cursor, or any MCP client) and connect in about a minute; one-click install for ChatGPT and Cursor, copy-paste server URL for Claude and the rest; prompt examples, capabilities, privacy controls')}
+${page('Integrations / MCP', `${SITE}/integrations`, 'pick your assistant (ChatGPT, Claude, Cursor, or any MCP client) and connect in about a minute; one-click connect for ChatGPT, Claude and Cursor, copy-paste server URL for any other MCP client; prompt examples, capabilities, privacy controls')}
 ${page('Manilo in ChatGPT', `${SITE}/chatgpt`, 'import bank statements by chat (ChatGPT or Claude), connection steps, statement formats, trial and pricing FAQ')}
 ${page('About', `${SITE}/about`, 'who makes Manilo (formerly Ledgy), platform, price, contact')}`,
     `## Import

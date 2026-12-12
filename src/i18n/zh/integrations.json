@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "将 Manilo 连接到 ChatGPT、Claude 和 Cursor — MCP 记账应用",
-    "description": "Manilo 是自带原生 MCP 服务器的记账应用。ChatGPT 和 Cursor 一键连接，Claude 及任何 MCP 客户端复制粘贴 URL 即可。约 1 分钟完成设置。",
-    "ogDescription": "选择你的 AI 助手，约一分钟连接 Manilo——ChatGPT 和 Cursor 一键搞定，Claude 及其他客户端复制粘贴 MCP URL 即可。",
+    "description": "Manilo 是自带原生 MCP 服务器的记账应用。ChatGPT、Claude 和 Cursor 一键连接，任何 MCP 客户端复制粘贴 URL 即可。约 1 分钟完成设置。",
+    "ogDescription": "选择你的 AI 助手，约一分钟连接 Manilo：ChatGPT、Claude 和 Cursor 一键搞定，其他客户端复制粘贴 MCP URL 即可。",
     "keywords": "MCP 记账, Manilo 连接 ChatGPT, Claude 记账, Cursor MCP 服务器, MCP 服务器设置, 模型上下文协议 记账, AI 记账, 用 Claude 记支出",
     "twitterTitle": "将 Manilo 连接到 ChatGPT、Claude 和 Cursor — MCP 记账应用",
     "twitterDescription": "自带原生 MCP 服务器的记账应用。选好助手，约一分钟连接，然后直接问你的钱。"
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "如何将 Manilo 连接到 Claude",
-      "description": "将 Manilo 记账应用作为自定义 MCP 连接器添加到 Claude。",
+      "description": "通过 Claude 的连接器目录，两步将 Manilo 记账应用连接到 Claude。",
       "steps": [
-        { "name": "打开连接器设置", "text": "在 claude.ai 或 Claude Desktop 中，前往设置 → 连接器 → 添加自定义连接器。" },
-        { "name": "粘贴 Manilo 服务器 URL", "text": "名称：Manilo。服务器 URL：https://api.manilo.app/mcp。" },
-        { "name": "添加并登录", "text": "点击“添加”，使用 Apple、Google 或邮箱登录，然后在任意聊天的连接器菜单中启用 Manilo。" }
+        { "name": "将 Manilo 连接到 Claude", "text": "在 Claude 的连接器目录中打开 Manilo 并点击“连接”。" },
+        { "name": "按提示操作", "text": "使用 Apple、Google 或邮箱登录并授权。之后在任意聊天中向 Claude 询问你的收支即可。" }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "复制服务器 URL",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 步 · 一键连接" },
-      "claude": { "name": "Claude", "hint": "3 步 · 复制一个 URL" },
+      "claude": { "name": "Claude", "hint": "2 步 · 一键连接" },
       "cursor": { "name": "Cursor", "hint": "2 步 · 一键连接" },
       "other": { "name": "其他", "hint": "Windsurf、VS Code 等" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "将 Manilo 连接到 Claude",
       "step1": {
-        "title": "打开连接器设置",
-        "pre": "在",
-        "mid": "或 Claude Desktop 中，前往",
-        "settingsPath": "设置 → 连接器",
-        "addConnector": "添加自定义连接器",
-        "end": "。"
+        "title": "将 Manilo 连接到 Claude",
+        "body": "点按按钮，在 Claude 的连接器目录中打开 Manilo。",
+        "cta": "将 Manilo 连接到 Claude"
       },
       "step2": {
-        "title": "粘贴 Manilo 服务器 URL",
-        "nameLabel": "名称：",
-        "serverLabel": "服务器 URL：",
-        "legacyPre": "已经通过旧地址",
-        "legacyPost": "连接过？它仍然有效——无需重新连接。"
-      },
-      "step3": {
-        "title": "添加并登录",
-        "bodyHtml": "点击<strong>添加</strong>，使用 Apple、Google 或邮箱登录，然后在任意聊天的连接器菜单中启用 <strong>Manilo</strong>。"
+        "title": "按提示操作",
+        "bodyHtml": "点击<strong>连接</strong>，使用 Apple、Google 或邮箱登录并授权。"
       },
       "done": {
         "title": "就这样——直接问",
         "bodyHtml": "<em>“我 4 月的支出和 3 月相比怎么样？”</em>Claude 会根据你自己的数据回答。"
+      },
+      "manual": {
+        "summary": "使用 Claude Code，或想手动添加？",
+        "pre": "在",
+        "mid": "或 Claude Desktop 中，前往",
+        "settingsPath": "设置 → 连接器",
+        "addConnector": "添加自定义连接器",
+        "end": "。",
+        "nameLabel": "名称：",
+        "serverLabel": "服务器 URL：",
+        "addHtml": "点击<strong>添加</strong>，使用 Apple、Google 或邮箱登录，然后在任意聊天的连接器菜单中启用 <strong>Manilo</strong>。",
+        "legacyPre": "已经通过旧地址",
+        "legacyPost": "连接过？它仍然有效——无需重新连接。",
+        "claudeCode": "在 Claude Code 中运行以下命令，然后通过 /mcp 登录："
       },
       "morePre": "你也可以把银行账单直接丢进 Claude 完成导入——参见",
       "moreLink": "图文教程",

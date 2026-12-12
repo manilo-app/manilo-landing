@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "Hangi ChatGPT planı gerekiyor? Ücretsiz plan çalışır mı?",
-        "a": "ChatGPT'deki Manilo uygulaması, uygulama bağlantısından özel bir kurulum gerektirmeden bağlanır; ChatGPT uygulamalarının sunulduğu yerlerde ücretsiz plan çalışır. Elle Developer-mode yolu ChatGPT Plus, Pro veya Business gerektirir. Claude özel bağlayıcıları claude.ai ve Claude Desktop'ta çalışır. Uzak sunucuları OAuth ile destekleyen Cursor, Windsurf ve diğer MCP istemcileri de çalışır."
+        "a": "ChatGPT'deki Manilo uygulaması, uygulama bağlantısından özel bir kurulum gerektirmeden bağlanır; ChatGPT uygulamalarının sunulduğu yerlerde ücretsiz plan çalışır. Elle Developer-mode yolu ChatGPT Plus, Pro veya Business gerektirir. Claude'da Manilo, claude.ai'de ya da Claude Desktop'ta bağlayıcı dizininden bağlanır. Uzak sunucuları OAuth ile destekleyen Cursor, Windsurf ve diğer MCP istemcileri de çalışır."
       },
       {
         "id": "more",

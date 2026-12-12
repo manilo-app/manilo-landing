@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "どのChatGPTプランが必要ですか？無料プランでも使えますか？",
-        "a": "ChatGPTのManiloアプリは、アプリのリンクから特別な設定なしで直接接続できます。ChatGPTアプリが利用できる地域なら、無料プランでも動きます。手動の開発者モード経由は、ChatGPT Plus、Pro、またはBusinessが必要です。Claudeのカスタムコネクタは、claude.aiとClaude Desktopで動作します。CursorやWindsurfなど、OAuth対応のリモートサーバーをサポートするMCPクライアントでも使えます。"
+        "a": "ChatGPTのManiloアプリは、アプリのリンクから特別な設定なしで直接接続できます。ChatGPTアプリが利用できる地域なら、無料プランでも動きます。手動の開発者モード経由は、ChatGPT Plus、Pro、またはBusinessが必要です。Claudeでは、claude.aiでもClaude Desktopでも、コネクタディレクトリからManiloを接続できます。CursorやWindsurfなど、OAuth対応のリモートサーバーをサポートするMCPクライアントでも使えます。"
       },
       {
         "id": "more",

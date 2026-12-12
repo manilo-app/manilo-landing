@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Manilo को ChatGPT, Claude और Cursor से जोड़ें — MCP खर्च ट्रैकर",
-    "description": "Manilo — नेटिव MCP सर्वर वाला खर्च ट्रैकर। ChatGPT या Cursor एक क्लिक में, Claude या कोई भी MCP क्लाइंट कॉपी-पेस्ट URL से जोड़ें। सेटअप में करीब 1 मिनट।",
-    "ogDescription": "अपना AI असिस्टेंट चुनें और Manilo को करीब एक मिनट में कनेक्ट करें — ChatGPT और Cursor के लिए एक क्लिक, Claude और बाकी हर क्लाइंट के लिए कॉपी-पेस्ट MCP URL।",
+    "description": "Manilo — नेटिव MCP सर्वर वाला खर्च ट्रैकर। ChatGPT, Claude या Cursor एक क्लिक में, कोई भी MCP क्लाइंट कॉपी-पेस्ट URL से जोड़ें। सेटअप में करीब 1 मिनट।",
+    "ogDescription": "अपना AI असिस्टेंट चुनें और Manilo को करीब एक मिनट में कनेक्ट करें: ChatGPT, Claude और Cursor के लिए एक क्लिक, बाकी हर क्लाइंट के लिए कॉपी-पेस्ट MCP URL।",
     "keywords": "mcp expense tracker, manilo chatgpt कनेक्ट, claude खर्च ट्रैकर, cursor mcp server, mcp server setup hindi, model context protocol finance, ai खर्च ट्रैकर, claude से खर्च दर्ज करना",
     "twitterTitle": "Manilo को ChatGPT, Claude और Cursor से जोड़ें — MCP खर्च ट्रैकर",
     "twitterDescription": "नेटिव MCP सर्वर वाला खर्च ट्रैकर। असिस्टेंट चुनें, करीब एक मिनट में कनेक्ट करें, फिर बस अपने पैसों के बारे में पूछें।"
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "Manilo को Claude से कैसे जोड़ें",
-      "description": "Manilo खर्च ट्रैकर को Claude में कस्टम MCP कनेक्टर की तरह जोड़ें।",
+      "description": "Manilo खर्च ट्रैकर को Claude की कनेक्टर डायरेक्टरी से दो स्टेप में Claude से जोड़ें।",
       "steps": [
-        { "name": "कनेक्टर सेटिंग्स खोलें", "text": "claude.ai या Claude Desktop में Settings → Connectors → Add custom connector खोलें।" },
-        { "name": "Manilo सर्वर URL पेस्ट करें", "text": "Name: Manilo। Server URL: https://api.manilo.app/mcp" },
-        { "name": "Add करके साइन इन करें", "text": "Add पर क्लिक करें, Apple, Google या ईमेल से साइन इन करें, फिर किसी भी चैट में connectors मेन्यू से Manilo चालू करें।" }
+        { "name": "Manilo को Claude से कनेक्ट करें", "text": "Claude की कनेक्टर डायरेक्टरी में Manilo खोलें और Connect पर क्लिक करें।" },
+        { "name": "निर्देश फ़ॉलो करें", "text": "Apple, Google या ईमेल से साइन इन करके एक्सेस दें। फिर किसी भी चैट में Claude से अपने पैसों के बारे में पूछें।" }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "सर्वर URL कॉपी करें",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 स्टेप · एक क्लिक" },
-      "claude": { "name": "Claude", "hint": "3 स्टेप · URL कॉपी करें" },
+      "claude": { "name": "Claude", "hint": "2 स्टेप · एक क्लिक" },
       "cursor": { "name": "Cursor", "hint": "2 स्टेप · एक क्लिक" },
       "other": { "name": "अन्य", "hint": "Windsurf, VS Code वगैरह" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "Manilo को Claude से जोड़ें",
       "step1": {
-        "title": "कनेक्टर सेटिंग्स खोलें",
-        "pre": "सबसे पहले",
-        "mid": "या Claude Desktop में",
-        "settingsPath": "Settings → Connectors",
-        "addConnector": "Add custom connector",
-        "end": " खोलें।"
+        "title": "Manilo को Claude से कनेक्ट करें",
+        "body": "यह बटन Claude की कनेक्टर डायरेक्टरी में Manilo खोलता है।",
+        "cta": "Manilo को Claude से कनेक्ट करें"
       },
       "step2": {
-        "title": "Manilo सर्वर URL पेस्ट करें",
-        "nameLabel": "Name:",
-        "serverLabel": "Server URL:",
-        "legacyPre": "पहले से पुराने",
-        "legacyPost": "एड्रेस से कनेक्टेड हैं? वह चलता रहेगा — दोबारा कनेक्ट करने की ज़रूरत नहीं।"
-      },
-      "step3": {
-        "title": "Add करके साइन इन करें",
-        "bodyHtml": "<strong>Add</strong> पर क्लिक करें, Apple, Google या ईमेल से साइन इन करें, फिर किसी भी चैट में connectors मेन्यू से <strong>Manilo</strong> चालू करें।"
+        "title": "निर्देश फ़ॉलो करें",
+        "bodyHtml": "<strong>Connect</strong> पर क्लिक करें, Apple, Google या ईमेल से साइन इन करें और एक्सेस दें।"
       },
       "done": {
         "title": "बस — अब पूछिए",
         "bodyHtml": "<em>“मार्च के मुकाबले अप्रैल का खर्च कैसा रहा?”</em> Claude आपके अपने डेटा से जवाब देता है।"
+      },
+      "manual": {
+        "summary": "Claude Code इस्तेमाल करते हैं, या मैन्युअल रूप से जोड़ना पसंद है?",
+        "pre": "सबसे पहले",
+        "mid": "या Claude Desktop में",
+        "settingsPath": "Settings → Connectors",
+        "addConnector": "Add custom connector",
+        "end": " खोलें।",
+        "nameLabel": "Name:",
+        "serverLabel": "Server URL:",
+        "addHtml": "<strong>Add</strong> पर क्लिक करें, Apple, Google या ईमेल से साइन इन करें, फिर किसी भी चैट में connectors मेन्यू से <strong>Manilo</strong> चालू करें।",
+        "legacyPre": "पहले से पुराने",
+        "legacyPost": "एड्रेस से कनेक्टेड हैं? वह चलता रहेगा — दोबारा कनेक्ट करने की ज़रूरत नहीं।",
+        "claudeCode": "Claude Code में यह कमांड चलाएँ, फिर /mcp से साइन इन करें:"
       },
       "morePre": "Claude में बैंक स्टेटमेंट डालकर भी इंपोर्ट करवा सकते हैं — देखें",
       "moreLink": "पूरी गाइड",

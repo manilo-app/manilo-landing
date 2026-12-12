@@ -1,7 +1,7 @@
 ---
 title: "How to use ChatGPT for budgeting without a bank login"
 description: "On iPhone, connect ChatGPT to Manilo, set budgets and ask what is left. You log spending or upload statements yourself; no bank password is ever needed."
-updated: 2026-10-25
+updated: 2026-12-12
 topics: ["chatgpt", "bank-import"]
 plan: cloud
 faq:
@@ -10,7 +10,7 @@ faq:
   - q: "What happens to my budgets if I disconnect ChatGPT?"
     a: "Your budgets and expenses stay in Manilo after you disconnect ChatGPT, which loses access to them right away. [Connect ChatGPT](/help/connect-chatgpt) shows where to disconnect and how to connect it again."
   - q: "Can Claude run the same budget conversation?"
-    a: "Claude can work with the same budgets once you add Manilo to it as a custom connector, since both assistants save to the account your iPhone app uses. The steps are in [connect Claude and other MCP clients](/help/connect-claude-and-other-mcp-clients)."
+    a: "Claude can work with the same budgets once you connect Manilo from Claude's connector directory, since both assistants save to the account your iPhone app uses. The steps are in [connect Claude and other MCP clients](/help/connect-claude-and-other-mcp-clients)."
 ---
 
 ChatGPT can set your budgets and tell you what is left without a bank login once it is connected to Manilo, an iPhone expense app that works from the spending you log or upload yourself. The ChatGPT connection is part of Manilo Cloud: $5.99/month or $39.99/year, with a 7-day free trial.

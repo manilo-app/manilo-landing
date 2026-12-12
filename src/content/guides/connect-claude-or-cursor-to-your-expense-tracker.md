@@ -1,7 +1,7 @@
 ---
 title: "How to connect Claude or Cursor to your expense tracker"
-description: "Claude and Cursor log and read your Manilo expenses through a hosted MCP server: add https://api.manilo.app/mcp, sign in once, then ask in plain English."
-updated: 2026-10-25
+description: "Add Manilo to Claude from its connector directory or to Cursor in one click, sign in once, then log and read your expenses in plain English."
+updated: 2026-12-12
 topics: ["claude-and-mcp"]
 plan: cloud
 faq:
@@ -13,11 +13,11 @@ faq:
     a: "Manilo never logs in to your bank, so new spending reaches Claude only through entries you make or a statement file you attach yourself. [Privacy and your data](/help/privacy-and-your-data) covers the rest of what the assistant can read."
 ---
 
-Claude and Cursor can read and log your Manilo expenses once you add the Manilo MCP server, https://api.manilo.app/mcp, and approve the sign-in it opens. MCP, the Model Context Protocol, is how an AI assistant works with records kept in another app, and Manilo runs this server itself, so you set up no software.
+Claude and Cursor can read and log your Manilo expenses once you connect them, Claude from its connector directory and Cursor with a one-click install, and approve the sign-in that opens. Both reach the same Manilo MCP server, https://api.manilo.app/mcp. MCP, the Model Context Protocol, is how an AI assistant works with records kept in another app, and Manilo runs this server itself, so you set up no software.
 
 ## How to add the Manilo MCP server to claude.ai or Claude Desktop
 
-In claude.ai and the Claude Desktop app, Manilo goes in as a custom connector in Settings; [Connect Claude and other MCP clients](/help/connect-claude-and-other-mcp-clients) lists each click. Once it is added, a first question such as "What did I spend this week?" is a quick way to see that Claude can reach your account.
+In claude.ai and the Claude Desktop app, Manilo is listed in [Claude's connector directory](https://claude.ai/directory/connectors/ledgy): click Connect and approve the sign-in, or add it manually as a custom connector with https://api.manilo.app/mcp. [Connect Claude and other MCP clients](/help/connect-claude-and-other-mcp-clients) lists each click. Once it is added, a first question such as "What did I spend this week?" is a quick way to see that Claude can reach your account.
 
 ## How to add Manilo to Cursor or another MCP client
 

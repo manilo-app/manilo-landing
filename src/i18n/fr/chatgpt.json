@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "Quelle offre ChatGPT faut-il ? L’offre gratuite suffit-elle ?",
-        "a": "L’app Manilo dans ChatGPT se connecte directement depuis le lien de l’app, sans réglage particulier ; là où les apps ChatGPT sont disponibles, l’offre gratuite fonctionne. Le parcours manuel en mode développeur nécessite ChatGPT Plus, Pro ou Business. Les connecteurs personnalisés Claude fonctionnent sur claude.ai et Claude Desktop. Cursor, Windsurf et les autres clients MCP compatibles avec les serveurs distants et OAuth fonctionnent aussi."
+        "a": "L’app Manilo dans ChatGPT se connecte directement depuis le lien de l’app, sans réglage particulier ; là où les apps ChatGPT sont disponibles, l’offre gratuite fonctionne. Le parcours manuel en mode développeur nécessite ChatGPT Plus, Pro ou Business. Dans Claude, Manilo se connecte depuis le répertoire de connecteurs, sur claude.ai ou dans Claude Desktop. Cursor, Windsurf et les autres clients MCP compatibles avec les serveurs distants et OAuth fonctionnent aussi."
       },
       {
         "id": "more",

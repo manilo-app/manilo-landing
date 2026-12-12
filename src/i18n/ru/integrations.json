@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Manilo + ChatGPT, Claude и Cursor — MCP-трекер расходов",
-    "description": "Manilo — трекер расходов со встроенным MCP-сервером. Подключите ChatGPT или Cursor в один клик, Claude и любой MCP-клиент — вставкой URL. Настройка за минуту.",
-    "ogDescription": "Выберите своего ИИ-ассистента и подключите Manilo примерно за минуту: один клик для ChatGPT и Cursor, копируемый MCP-URL для Claude и всех остальных клиентов.",
+    "description": "Manilo — трекер расходов со встроенным MCP-сервером. Подключите ChatGPT, Claude или Cursor в один клик, любой MCP-клиент — вставкой URL. Настройка за минуту.",
+    "ogDescription": "Выберите своего ИИ-ассистента и подключите Manilo примерно за минуту: один клик для ChatGPT, Claude и Cursor, копируемый MCP-URL для всех остальных клиентов.",
     "keywords": "mcp трекер расходов, подключить manilo к chatgpt, claude трекер расходов, cursor mcp сервер, настройка mcp сервера, model context protocol финансы, ии учёт расходов, записывать расходы из claude",
     "twitterTitle": "Manilo + ChatGPT, Claude и Cursor — MCP-трекер расходов",
     "twitterDescription": "Трекер расходов со встроенным MCP-сервером. Выберите ассистента, подключите примерно за минуту — и просто спрашивайте о своих деньгах."
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "Как подключить Manilo к Claude",
-      "description": "Добавьте трекер расходов Manilo в Claude как пользовательский MCP-коннектор.",
+      "description": "Подключите трекер расходов Manilo к Claude из каталога коннекторов Claude за два шага.",
       "steps": [
-        { "name": "Откройте настройки коннекторов", "text": "В claude.ai или Claude Desktop откройте «Настройки → Коннекторы» → «Добавить пользовательский коннектор»." },
-        { "name": "Вставьте URL сервера Manilo", "text": "Название: Manilo. URL сервера: https://api.manilo.app/mcp." },
-        { "name": "Добавьте и войдите", "text": "Нажмите «Добавить», войдите через Apple, Google или по электронной почте, затем включите Manilo в меню коннекторов в любом чате." }
+        { "name": "Подключите Manilo к Claude", "text": "Откройте Manilo в каталоге коннекторов Claude и нажмите Connect." },
+        { "name": "Следуйте инструкциям", "text": "Войдите через Apple, Google или по электронной почте и разрешите доступ. Затем спрашивайте Claude о своих деньгах в любом чате." }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "Скопировать URL сервера",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 шага · один клик" },
-      "claude": { "name": "Claude", "hint": "3 шага · вставить URL" },
+      "claude": { "name": "Claude", "hint": "2 шага · один клик" },
       "cursor": { "name": "Cursor", "hint": "2 шага · один клик" },
       "other": { "name": "Другой", "hint": "Windsurf, VS Code и не только" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "Подключите Manilo к Claude",
       "step1": {
-        "title": "Откройте настройки коннекторов",
-        "pre": "В",
-        "mid": "или Claude Desktop откройте",
-        "settingsPath": "Настройки → Коннекторы",
-        "addConnector": "Добавить пользовательский коннектор",
-        "end": "."
+        "title": "Подключите Manilo к Claude",
+        "body": "Кнопка откроет Manilo в каталоге коннекторов Claude.",
+        "cta": "Подключить Manilo к Claude"
       },
       "step2": {
-        "title": "Вставьте URL сервера Manilo",
-        "nameLabel": "Название:",
-        "serverLabel": "URL сервера:",
-        "legacyPre": "Уже подключены через",
-        "legacyPost": "(старый адрес)? Он продолжает работать — переподключаться не нужно."
-      },
-      "step3": {
-        "title": "Добавьте и войдите",
-        "bodyHtml": "Нажмите <strong>Добавить</strong>, войдите через Apple, Google или по электронной почте, затем включите <strong>Manilo</strong> в меню коннекторов в любом чате."
+        "title": "Следуйте инструкциям",
+        "bodyHtml": "Нажмите <strong>Connect</strong>, войдите через Apple, Google или по электронной почте и разрешите доступ."
       },
       "done": {
         "title": "Готово — просто спрашивайте",
         "bodyHtml": "<em>«Как мои траты в апреле соотносятся с мартом?»</em> Claude ответит на основе ваших данных."
+      },
+      "manual": {
+        "summary": "Пользуетесь Claude Code или хотите добавить вручную?",
+        "pre": "В",
+        "mid": "или Claude Desktop откройте",
+        "settingsPath": "Настройки → Коннекторы",
+        "addConnector": "Добавить пользовательский коннектор",
+        "end": ".",
+        "nameLabel": "Название:",
+        "serverLabel": "URL сервера:",
+        "addHtml": "Нажмите <strong>Добавить</strong>, войдите через Apple, Google или по электронной почте, затем включите <strong>Manilo</strong> в меню коннекторов в любом чате.",
+        "legacyPre": "Уже подключены через",
+        "legacyPost": "(старый адрес)? Он продолжает работать — переподключаться не нужно.",
+        "claudeCode": "В Claude Code выполните эту команду, затем войдите через /mcp:"
       },
       "morePre": "Банковскую выписку можно просто отправить в Claude — и она импортируется: смотрите",
       "moreLink": "руководство",

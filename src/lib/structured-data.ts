@@ -1,4 +1,4 @@
-import { SITE, SITE_NAME, APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL, SUPPORT_EMAIL } from '../consts';
+import { SITE, SITE_NAME, APP_STORE_URL, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, GITHUB_MCP_URL, SUPPORT_EMAIL } from '../consts';
 
 type JsonLd = Record<string, unknown>;
 
@@ -90,6 +90,6 @@ export function organization(): JsonLd {
     ...PUBLISHER,
     alternateName: 'Ledgy',
     email: SUPPORT_EMAIL,
-    sameAs: [APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL],
+    sameAs: [APP_STORE_URL, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, GITHUB_MCP_URL],
   };
 }

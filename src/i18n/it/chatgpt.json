@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "Quale piano ChatGPT mi serve? Funziona con il piano gratuito?",
-        "a": "L’app Manilo in ChatGPT si collega direttamente dal link dell’app, senza configurazioni particolari; dove le app di ChatGPT sono disponibili, funziona anche con il piano gratuito. Il percorso manuale con la Modalità sviluppatore richiede ChatGPT Plus, Pro o Business. I connettori personalizzati di Claude funzionano su claude.ai e in Claude Desktop. Funzionano anche Cursor, Windsurf e gli altri client MCP che supportano server remoti con OAuth."
+        "a": "L’app Manilo in ChatGPT si collega direttamente dal link dell’app, senza configurazioni particolari; dove le app di ChatGPT sono disponibili, funziona anche con il piano gratuito. Il percorso manuale con la Modalità sviluppatore richiede ChatGPT Plus, Pro o Business. In Claude, Manilo si collega dalla directory dei connettori, su claude.ai o in Claude Desktop. Funzionano anche Cursor, Windsurf e gli altri client MCP che supportano server remoti con OAuth."
       },
       {
         "id": "more",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Połącz Manilo z ChatGPT, Claude i Cursor — tracker wydatków MCP",
-    "description": "Manilo to tracker wydatków z natywnym serwerem MCP. ChatGPT i Cursor połączysz jednym kliknięciem, Claude i inne klienty MCP — wklejając URL. Ok. 1 minuty.",
-    "ogDescription": "Wybierz swojego asystenta AI i połącz Manilo w około minutę — jedno kliknięcie dla ChatGPT i Cursor, a dla Claude i pozostałych klientów adres MCP do wklejenia.",
+    "description": "Manilo to tracker wydatków z natywnym serwerem MCP. ChatGPT, Claude i Cursor połączysz jednym kliknięciem, inne klienty MCP wklejając URL. Ok. 1 minuty.",
+    "ogDescription": "Wybierz swojego asystenta AI i połącz Manilo w około minutę: jedno kliknięcie dla ChatGPT, Claude i Cursor, a dla pozostałych klientów adres MCP do wklejenia.",
     "keywords": "mcp tracker wydatków, połącz manilo z chatgpt, wydatki przez claude, serwer mcp cursor, konfiguracja serwera mcp, model context protocol finanse, zapisywanie wydatków ai, wydatki z claude",
     "twitterTitle": "Połącz Manilo z ChatGPT, Claude i Cursor — tracker wydatków MCP",
     "twitterDescription": "Tracker wydatków z natywnym serwerem MCP. Wybierz asystenta, połącz w około minutę i po prostu pytaj o swoje pieniądze."
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "Jak połączyć Manilo z Claude",
-      "description": "Dodaj tracker wydatków Manilo do Claude jako niestandardowy konektor MCP.",
+      "description": "Połącz tracker wydatków Manilo z Claude w dwóch krokach, prosto z katalogu konektorów Claude.",
       "steps": [
-        { "name": "Otwórz ustawienia konektorów", "text": "W claude.ai lub Claude Desktop przejdź do Ustawienia → Konektory → Dodaj niestandardowy konektor." },
-        { "name": "Wklej adres serwera Manilo", "text": "Nazwa: Manilo. Adres serwera: https://api.manilo.app/mcp." },
-        { "name": "Dodaj i zaloguj się", "text": "Kliknij Dodaj, zaloguj się przez Apple, Google lub e-mail, a potem włącz Manilo w menu konektorów w dowolnym czacie." }
+        { "name": "Połącz Manilo z Claude", "text": "Otwórz Manilo w katalogu konektorów Claude i kliknij Połącz." },
+        { "name": "Postępuj zgodnie z instrukcjami", "text": "Zaloguj się przez Apple, Google lub e-mail i przyznaj dostęp. Potem pytaj Claude o swoje pieniądze w dowolnym czacie." }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "Skopiuj adres serwera",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 kroki · jedno kliknięcie" },
-      "claude": { "name": "Claude", "hint": "3 kroki · wklej URL" },
+      "claude": { "name": "Claude", "hint": "2 kroki · jedno kliknięcie" },
       "cursor": { "name": "Cursor", "hint": "2 kroki · jedno kliknięcie" },
       "other": { "name": "Inne", "hint": "Windsurf, VS Code i więcej" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "Połącz Manilo z Claude",
       "step1": {
-        "title": "Otwórz ustawienia konektorów",
-        "pre": "W",
-        "mid": "lub Claude Desktop otwórz",
-        "settingsPath": "Ustawienia → Konektory",
-        "addConnector": "Dodaj niestandardowy konektor",
-        "end": "."
+        "title": "Połącz Manilo z Claude",
+        "body": "Przycisk otwiera Manilo w katalogu konektorów Claude.",
+        "cta": "Połącz Manilo z Claude"
       },
       "step2": {
-        "title": "Wklej adres serwera Manilo",
-        "nameLabel": "Nazwa:",
-        "serverLabel": "Adres serwera:",
-        "legacyPre": "Połączenie dodane wcześniej przez stary adres",
-        "legacyPost": "nadal działa — nie musisz łączyć się ponownie."
-      },
-      "step3": {
-        "title": "Dodaj i zaloguj się",
-        "bodyHtml": "Kliknij <strong>Dodaj</strong>, zaloguj się przez Apple, Google lub e-mail, a potem włącz <strong>Manilo</strong> w menu konektorów w dowolnym czacie."
+        "title": "Postępuj zgodnie z instrukcjami",
+        "bodyHtml": "Kliknij <strong>Połącz</strong>, zaloguj się przez Apple, Google lub e-mail i przyznaj dostęp."
       },
       "done": {
         "title": "To wszystko — po prostu pytaj",
         "bodyHtml": "<em>„Jak moje wydatki z kwietnia wypadają na tle marca?”</em> Claude odpowiada na podstawie Twoich danych."
+      },
+      "manual": {
+        "summary": "Korzystasz z Claude Code albo wolisz dodać go ręcznie?",
+        "pre": "W",
+        "mid": "lub Claude Desktop otwórz",
+        "settingsPath": "Ustawienia → Konektory",
+        "addConnector": "Dodaj niestandardowy konektor",
+        "end": ".",
+        "nameLabel": "Nazwa:",
+        "serverLabel": "Adres serwera:",
+        "addHtml": "Kliknij <strong>Dodaj</strong>, zaloguj się przez Apple, Google lub e-mail, a potem włącz <strong>Manilo</strong> w menu konektorów w dowolnym czacie.",
+        "legacyPre": "Połączenie dodane wcześniej przez stary adres",
+        "legacyPost": "nadal działa — nie musisz łączyć się ponownie.",
+        "claudeCode": "W Claude Code uruchom to polecenie, a potem zaloguj się przez /mcp:"
       },
       "morePre": "Do Claude możesz też wrzucić wyciąg bankowy i go zaimportować — zobacz",
       "moreLink": "przewodnik",

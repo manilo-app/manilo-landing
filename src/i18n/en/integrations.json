@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Connect ChatGPT, Claude or Cursor to your expenses – Manilo",
-    "description": "Manilo is the expense tracker with a native MCP server. Connect ChatGPT or Cursor in one click, Claude or any MCP client with a copy-paste URL. ~1 minute setup.",
-    "ogDescription": "Pick your AI assistant and connect Manilo in about a minute — one click for ChatGPT and Cursor, a copy-paste MCP URL for Claude and every other client.",
+    "description": "Manilo is the expense tracker with a native MCP server. Connect ChatGPT, Claude or Cursor in one click, any MCP client with a copy-paste URL. ~1 minute setup.",
+    "ogDescription": "Pick your AI assistant and connect Manilo in about a minute: one click for ChatGPT, Claude and Cursor, a copy-paste MCP URL for every other client.",
     "keywords": "mcp expense tracker, connect manilo to chatgpt, claude expense tracker, cursor mcp server, mcp server setup, model context protocol finance, ai expense logger, log expenses from claude",
     "twitterTitle": "Connect ChatGPT, Claude or Cursor to your expenses – Manilo",
     "twitterDescription": "The expense tracker with a native MCP server. Pick your assistant, connect in about a minute, then just ask about your money."
@@ -32,19 +32,15 @@
     },
     "howtoClaude": {
       "name": "How to connect Manilo to Claude",
-      "description": "Add the Manilo expense tracker to Claude as a custom MCP connector.",
+      "description": "Connect the Manilo expense tracker to Claude from Claude's connector directory in two steps.",
       "steps": [
         {
-          "name": "Open connector settings",
-          "text": "In claude.ai or Claude Desktop, go to Settings → Connectors → Add custom connector."
+          "name": "Connect Manilo to Claude",
+          "text": "Open Manilo in Claude's connector directory and click Connect."
         },
         {
-          "name": "Paste the Manilo server URL",
-          "text": "Name: Manilo. Server URL: https://api.manilo.app/mcp."
-        },
-        {
-          "name": "Add and sign in",
-          "text": "Click Add, sign in with Apple, Google, or email, then enable Manilo from the connectors menu in any chat."
+          "name": "Follow the instructions",
+          "text": "Sign in with Apple, Google, or email and grant access. Then ask Claude about your money in any chat."
         }
       ]
     },
@@ -86,7 +82,7 @@
       },
       "claude": {
         "name": "Claude",
-        "hint": "3 steps · copy a URL"
+        "hint": "2 steps · one click"
       },
       "cursor": {
         "name": "Cursor",
@@ -126,27 +122,31 @@
     "claude": {
       "title": "Connect Manilo to Claude",
       "step1": {
-        "title": "Open connector settings",
-        "pre": "In",
-        "mid": "or Claude Desktop, go to",
-        "settingsPath": "Settings → Connectors",
-        "addConnector": "Add custom connector",
-        "end": "."
+        "title": "Connect Manilo to Claude",
+        "body": "The button opens Manilo in Claude's connector directory.",
+        "cta": "Connect Manilo to Claude"
       },
       "step2": {
-        "title": "Paste the Manilo server URL",
-        "nameLabel": "Name:",
-        "serverLabel": "Server URL:",
-        "legacyPre": "Already connected via the old",
-        "legacyPost": "address? It keeps working — no need to reconnect."
-      },
-      "step3": {
-        "title": "Add and sign in",
-        "bodyHtml": "Click <strong>Add</strong>, sign in with Apple, Google, or email, then enable <strong>Manilo</strong> from the connectors menu in any chat."
+        "title": "Follow the instructions",
+        "bodyHtml": "Click <strong>Connect</strong>, sign in with Apple, Google, or email, and grant access."
       },
       "done": {
         "title": "That's it — just ask",
         "bodyHtml": "<em>“How does my April spending compare to March?”</em> Claude answers from your own data."
+      },
+      "manual": {
+        "summary": "Using Claude Code, or prefer to add it manually?",
+        "pre": "In",
+        "mid": "or Claude Desktop, go to",
+        "settingsPath": "Settings → Connectors",
+        "addConnector": "Add custom connector",
+        "end": ".",
+        "nameLabel": "Name:",
+        "serverLabel": "Server URL:",
+        "addHtml": "Click <strong>Add</strong>, sign in with Apple, Google, or email, then enable <strong>Manilo</strong> from the connectors menu in any chat.",
+        "legacyPre": "Already connected via the old",
+        "legacyPost": "address? It keeps working — no need to reconnect.",
+        "claudeCode": "In Claude Code, run this command, then sign in from /mcp:"
       },
       "morePre": "You can also drop a bank statement into Claude and have it imported — see",
       "moreLink": "the walkthrough",

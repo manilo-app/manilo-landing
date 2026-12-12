@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { navUrl, type Locale } from '../../i18n/config';
 import { getDict } from '../../i18n';
-import { APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL } from '../../consts';
+import { APP_STORE_URL, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, GITHUB_MCP_URL } from '../../consts';
 import { BANKS } from '../../data/banks';
 
 interface Props {
@@ -99,7 +99,7 @@ const orgLd = {
     availableLanguage: ['English'],
   },
   alternateName: 'Ledgy',
-  sameAs: [APP_STORE_URL, CHATGPT_APP_URL, GITHUB_MCP_URL],
+  sameAs: [APP_STORE_URL, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, GITHUB_MCP_URL],
 };
 
 const websiteLd = {

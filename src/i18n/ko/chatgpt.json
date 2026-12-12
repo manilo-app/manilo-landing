@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "ChatGPT는 어떤 요금제가 필요한가요? 무료 플랜도 되나요?",
-        "a": "ChatGPT의 Manilo 앱은 별도 설정 없이 앱 링크에서 바로 연결돼요. ChatGPT 앱이 제공되는 곳이라면 무료 플랜도 작동해요. 수동 개발자 모드 경로는 ChatGPT Plus, Pro 또는 Business가 필요해요. Claude 커스텀 커넥터는 claude.ai와 Claude Desktop에서 작동해요. OAuth 원격 서버를 지원하는 Cursor, Windsurf 등 다른 MCP 클라이언트도 돼요."
+        "a": "ChatGPT의 Manilo 앱은 별도 설정 없이 앱 링크에서 바로 연결돼요. ChatGPT 앱이 제공되는 곳이라면 무료 플랜도 작동해요. 수동 개발자 모드 경로는 ChatGPT Plus, Pro 또는 Business가 필요해요. Claude에서는 claude.ai와 Claude Desktop 모두 커넥터 디렉터리에서 Manilo를 연결해요. OAuth 원격 서버를 지원하는 Cursor, Windsurf 등 다른 MCP 클라이언트도 돼요."
       },
       {
         "id": "more",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "ManiloをChatGPT・Claude・Cursorに接続 — MCP対応支出管理",
-    "description": "ManiloはMCPサーバーを標準搭載した支出管理アプリ。ChatGPTやCursorはワンクリック、ClaudeなどのMCPクライアントはURLを貼るだけで接続。セットアップは約1分です。",
-    "ogDescription": "使っているAIアシスタントを選んで、約1分でManiloと接続。ChatGPTとCursorはワンクリック、Claudeやその他のクライアントはMCP URLをコピペするだけです。",
+    "description": "ManiloはMCPサーバーを標準搭載した支出管理アプリ。ChatGPT、Claude、Cursorはワンクリック、その他のMCPクライアントはURLを貼るだけで接続。セットアップは約1分です。",
+    "ogDescription": "使っているAIアシスタントを選んで、約1分でManiloと接続。ChatGPT、Claude、Cursorはワンクリック、その他のクライアントはMCP URLをコピペするだけです。",
     "keywords": "MCP 家計簿, ChatGPT 家計簿 連携, Claude 支出管理, Cursor MCPサーバー, MCPサーバー 設定, Model Context Protocol 家計, AI 支出 記録, Claudeから支出を記録",
     "twitterTitle": "ManiloをChatGPT・Claude・Cursorに接続 — MCP対応支出管理",
     "twitterDescription": "MCPサーバーを標準搭載した支出管理アプリ。アシスタントを選んで約1分で接続し、あとはお金のことを聞くだけ。"
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "ManiloをClaudeに接続する方法",
-      "description": "支出管理アプリManiloをカスタムMCPコネクタとしてClaudeに追加します。",
+      "description": "支出管理アプリManiloを、Claudeのコネクタディレクトリから2ステップでClaudeに接続します。",
       "steps": [
-        { "name": "コネクタ設定を開く", "text": "claude.aiまたはClaude Desktopで、設定 → コネクタ → カスタムコネクタを追加へ進みます。" },
-        { "name": "ManiloのサーバーURLを貼り付ける", "text": "名前: Manilo。サーバーURL: https://api.manilo.app/mcp。" },
-        { "name": "追加してサインイン", "text": "「追加」をクリックし、Apple、Google、またはメールでサインイン。その後、任意のチャットのコネクタメニューからManiloを有効にします。" }
+        { "name": "ManiloをClaudeに接続", "text": "ClaudeのコネクタディレクトリでManiloを開き、「接続」をクリックします。" },
+        { "name": "案内に従う", "text": "Apple、Google、またはメールでサインインしてアクセスを許可します。その後は、どのチャットでもClaudeにお金のことを聞くだけです。" }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "サーバーURLをコピー",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2ステップ · ワンクリック" },
-      "claude": { "name": "Claude", "hint": "3ステップ · URLをコピー" },
+      "claude": { "name": "Claude", "hint": "2ステップ · ワンクリック" },
       "cursor": { "name": "Cursor", "hint": "2ステップ · ワンクリック" },
       "other": { "name": "その他", "hint": "Windsurf、VS Codeなど" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "ManiloをClaudeに接続",
       "step1": {
-        "title": "コネクタ設定を開く",
-        "pre": "まず",
-        "mid": "または Claude Desktop で",
-        "settingsPath": "設定 → コネクタ",
-        "addConnector": "カスタムコネクタを追加",
-        "end": "を開きます。"
+        "title": "ManiloをClaudeに接続",
+        "body": "ボタンを押すと、ClaudeのコネクタディレクトリでManiloが開きます。",
+        "cta": "ManiloをClaudeに接続"
       },
       "step2": {
-        "title": "ManiloのサーバーURLを貼り付ける",
-        "nameLabel": "名前:",
-        "serverLabel": "サーバーURL:",
-        "legacyPre": "以前の",
-        "legacyPost": "アドレスで接続済みの場合も、そのまま動きます。再接続は不要です。"
-      },
-      "step3": {
-        "title": "追加してサインイン",
-        "bodyHtml": "<strong>追加</strong>をクリックし、Apple、Google、またはメールでサインイン。その後、任意のチャットのコネクタメニューから<strong>Manilo</strong>を有効にします。"
+        "title": "案内に従う",
+        "bodyHtml": "<strong>接続</strong>をクリックし、Apple、Google、またはメールでサインインしてアクセスを許可します。"
       },
       "done": {
         "title": "これで完了 — あとは聞くだけ",
         "bodyHtml": "<em>「4月の支出は3月と比べてどう？」</em> Claudeがあなた自身のデータから答えます。"
+      },
+      "manual": {
+        "summary": "Claude Codeを使う場合や、手動で追加したい場合",
+        "pre": "まず",
+        "mid": "または Claude Desktop で",
+        "settingsPath": "設定 → コネクタ",
+        "addConnector": "カスタムコネクタを追加",
+        "end": "を開きます。",
+        "nameLabel": "名前:",
+        "serverLabel": "サーバーURL:",
+        "addHtml": "<strong>追加</strong>をクリックし、Apple、Google、またはメールでサインイン。その後、任意のチャットのコネクタメニューから<strong>Manilo</strong>を有効にします。",
+        "legacyPre": "以前の",
+        "legacyPost": "アドレスで接続済みの場合も、そのまま動きます。再接続は不要です。",
+        "claudeCode": "Claude Codeでは、このコマンドを実行してから /mcp でサインインします："
       },
       "morePre": "銀行明細をClaudeに渡して、そのままインポートすることもできます。手順は",
       "moreLink": "こちらのガイド",

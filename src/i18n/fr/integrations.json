@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Connecter Manilo à ChatGPT, Claude et Cursor — MCP",
-    "description": "Manilo est le suivi des dépenses avec serveur MCP natif. ChatGPT et Cursor en un clic, Claude et tout client MCP via une URL à coller. Environ 1 minute.",
-    "ogDescription": "Choisissez votre assistant IA et connectez Manilo en une minute environ — un clic pour ChatGPT et Cursor, une URL MCP à coller pour Claude et tous les autres clients.",
+    "description": "Manilo est le suivi des dépenses avec serveur MCP natif. ChatGPT, Claude et Cursor en un clic, tout client MCP via une URL à coller. Environ 1 minute.",
+    "ogDescription": "Choisissez votre assistant IA et connectez Manilo en une minute environ : un clic pour ChatGPT, Claude et Cursor, une URL MCP à coller pour tous les autres clients.",
     "keywords": "mcp suivi des dépenses, connecter manilo à chatgpt, suivi des dépenses claude, serveur mcp cursor, configurer serveur mcp, model context protocol finance, dépenses par ia, enregistrer dépenses depuis claude",
     "twitterTitle": "Connecter Manilo à ChatGPT, Claude et Cursor — MCP",
     "twitterDescription": "Le suivi des dépenses avec serveur MCP natif. Choisissez votre assistant, connectez-le en une minute environ, puis interrogez simplement votre argent."
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "Comment connecter Manilo à Claude",
-      "description": "Ajoutez le suivi des dépenses Manilo à Claude comme connecteur personnalisé MCP.",
+      "description": "Connectez le suivi des dépenses Manilo à Claude depuis le répertoire de connecteurs de Claude, en deux étapes.",
       "steps": [
-        { "name": "Ouvrir les réglages des connecteurs", "text": "Dans claude.ai ou Claude Desktop, allez dans Paramètres → Connecteurs → Ajouter un connecteur personnalisé." },
-        { "name": "Coller l’URL du serveur Manilo", "text": "Nom : Manilo. URL du serveur : https://api.manilo.app/mcp." },
-        { "name": "Ajouter et se connecter", "text": "Cliquez sur Ajouter, connectez-vous avec Apple, Google ou e-mail, puis activez Manilo depuis le menu des connecteurs dans n’importe quel chat." }
+        { "name": "Connecter Manilo à Claude", "text": "Ouvrez Manilo dans le répertoire de connecteurs de Claude et cliquez sur Connecter." },
+        { "name": "Suivre les instructions", "text": "Connectez-vous avec Apple, Google ou e-mail et accordez l’accès. Interrogez ensuite Claude sur vos finances dans n’importe quel chat." }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "Copier l’URL du serveur",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 étapes · un clic" },
-      "claude": { "name": "Claude", "hint": "3 étapes · une URL à coller" },
+      "claude": { "name": "Claude", "hint": "2 étapes · un clic" },
       "cursor": { "name": "Cursor", "hint": "2 étapes · un clic" },
       "other": { "name": "Autre", "hint": "Windsurf, VS Code et plus" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "Connecter Manilo à Claude",
       "step1": {
-        "title": "Ouvrir les réglages des connecteurs",
-        "pre": "Dans",
-        "mid": "ou Claude Desktop, ouvrez",
-        "settingsPath": "Paramètres → Connecteurs",
-        "addConnector": "Ajouter un connecteur personnalisé",
-        "end": "."
+        "title": "Connecter Manilo à Claude",
+        "body": "Le bouton ouvre Manilo dans le répertoire de connecteurs de Claude.",
+        "cta": "Connecter Manilo à Claude"
       },
       "step2": {
-        "title": "Coller l’URL du serveur Manilo",
-        "nameLabel": "Nom :",
-        "serverLabel": "URL du serveur :",
-        "legacyPre": "Pas besoin de vous reconnecter si vous utilisiez l’ancienne adresse",
-        "legacyPost": "— elle fonctionne toujours."
-      },
-      "step3": {
-        "title": "Ajouter et se connecter",
-        "bodyHtml": "Cliquez sur <strong>Ajouter</strong>, connectez-vous avec Apple, Google ou e-mail, puis activez <strong>Manilo</strong> depuis le menu des connecteurs dans n’importe quel chat."
+        "title": "Suivre les instructions",
+        "bodyHtml": "Cliquez sur <strong>Connecter</strong>, connectez-vous avec Apple, Google ou e-mail, et accordez l’accès."
       },
       "done": {
         "title": "C’est tout — demandez",
         "bodyHtml": "<em>« Mes dépenses d’avril comparées à mars ? »</em> Claude répond à partir de vos propres données."
+      },
+      "manual": {
+        "summary": "Vous utilisez Claude Code, ou préférez l’ajouter manuellement ?",
+        "pre": "Dans",
+        "mid": "ou Claude Desktop, ouvrez",
+        "settingsPath": "Paramètres → Connecteurs",
+        "addConnector": "Ajouter un connecteur personnalisé",
+        "end": ".",
+        "nameLabel": "Nom :",
+        "serverLabel": "URL du serveur :",
+        "addHtml": "Cliquez sur <strong>Ajouter</strong>, connectez-vous avec Apple, Google ou e-mail, puis activez <strong>Manilo</strong> depuis le menu des connecteurs dans n’importe quel chat.",
+        "legacyPre": "Pas besoin de vous reconnecter si vous utilisiez l’ancienne adresse",
+        "legacyPost": "— elle fonctionne toujours.",
+        "claudeCode": "Dans Claude Code, lancez cette commande, puis connectez-vous depuis /mcp :"
       },
       "morePre": "Vous pouvez aussi déposer un relevé bancaire dans Claude et le faire importer — voir",
       "moreLink": "le guide pas à pas",

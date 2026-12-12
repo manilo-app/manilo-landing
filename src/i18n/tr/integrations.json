@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Manilo'yu ChatGPT, Claude ve Cursor'a Bağla — MCP Harcama Takibi",
-    "description": "Manilo, yerleşik MCP sunuculu harcama takip uygulaması. ChatGPT ve Cursor tek tıkla, Claude ve diğer MCP istemcileri kopyala-yapıştır URL ile bağlanır. Kurulum ~1 dk.",
-    "ogDescription": "Yapay zeka asistanını seç ve Manilo'yu yaklaşık bir dakikada bağla — ChatGPT ve Cursor için tek tık, Claude ve diğer tüm istemciler için kopyala-yapıştır MCP URL'si.",
+    "description": "Manilo, yerleşik MCP sunuculu harcama takip uygulaması. ChatGPT, Claude ve Cursor tek tıkla, diğer MCP istemcileri kopyala-yapıştır URL ile bağlanır. Kurulum ~1 dk.",
+    "ogDescription": "Yapay zeka asistanını seç ve Manilo'yu yaklaşık bir dakikada bağla: ChatGPT, Claude ve Cursor için tek tık, diğer tüm istemciler için kopyala-yapıştır MCP URL'si.",
     "keywords": "mcp harcama takibi, manilo chatgpt bağlama, claude harcama takibi, cursor mcp sunucusu, mcp sunucu kurulumu, model context protocol finans, yapay zeka harcama kaydı, claude ile harcama kaydetme",
     "twitterTitle": "Manilo'yu ChatGPT, Claude ve Cursor'a Bağla — MCP Harcama Takibi",
     "twitterDescription": "Yerleşik MCP sunuculu harcama takip uygulaması. Asistanını seç, yaklaşık bir dakikada bağlan, sonra paranı sohbette sor."
@@ -26,11 +26,10 @@
     },
     "howtoClaude": {
       "name": "Manilo'yu Claude'a bağlama",
-      "description": "Manilo harcama takip uygulamasını Claude'a özel MCP bağlayıcısı olarak ekle.",
+      "description": "Manilo harcama takip uygulamasını Claude'un bağlayıcı dizininden iki adımda Claude'a bağla.",
       "steps": [
-        { "name": "Bağlayıcı ayarlarını aç", "text": "claude.ai üzerinde veya Claude Desktop'ta Settings → Connectors → Add custom connector yolunu izle." },
-        { "name": "Manilo sunucu URL'sini yapıştır", "text": "Name: Manilo. Server URL: https://api.manilo.app/mcp." },
-        { "name": "Ekle ve giriş yap", "text": "Add'e tıkla, Apple, Google veya e-posta ile giriş yap, sonra herhangi bir sohbette bağlayıcılar menüsünden Manilo'yu etkinleştir." }
+        { "name": "Manilo'yu Claude'a bağla", "text": "Claude'un bağlayıcı dizininde Manilo'yu aç ve Connect'e tıkla." },
+        { "name": "Yönergeleri izle", "text": "Apple, Google veya e-posta ile giriş yap ve erişim ver. Sonra herhangi bir sohbette Claude'a paranla ilgili soru sor." }
       ]
     },
     "howtoCursor": {
@@ -60,7 +59,7 @@
     "copyAria": "Sunucu URL'sini kopyala",
     "tabs": {
       "chatgpt": { "name": "ChatGPT", "hint": "2 adım · tek tık" },
-      "claude": { "name": "Claude", "hint": "3 adım · URL kopyala" },
+      "claude": { "name": "Claude", "hint": "2 adım · tek tık" },
       "cursor": { "name": "Cursor", "hint": "2 adım · tek tık" },
       "other": { "name": "Diğer", "hint": "Windsurf, VS Code ve dahası" }
     },
@@ -93,27 +92,31 @@
     "claude": {
       "title": "Manilo'yu Claude'a bağla",
       "step1": {
-        "title": "Bağlayıcı ayarlarını aç",
-        "pre": "Önce",
-        "mid": "veya Claude Desktop'ta",
-        "settingsPath": "Settings → Connectors",
-        "addConnector": "Add custom connector",
-        "end": " adımına git."
+        "title": "Manilo'yu Claude'a bağla",
+        "body": "Düğme, Claude'un bağlayıcı dizininde Manilo'yu açar.",
+        "cta": "Manilo'yu Claude'a bağla"
       },
       "step2": {
-        "title": "Manilo sunucu URL'sini yapıştır",
-        "nameLabel": "Name:",
-        "serverLabel": "Server URL:",
-        "legacyPre": "Bağlantıyı eski",
-        "legacyPost": "adresiyle mi kurmuştun? Çalışmaya devam ediyor — yeniden bağlanmana gerek yok."
-      },
-      "step3": {
-        "title": "Ekle ve giriş yap",
-        "bodyHtml": "<strong>Add</strong>'e tıkla; Apple, Google veya e-posta ile giriş yap, sonra herhangi bir sohbette bağlayıcılar menüsünden <strong>Manilo</strong>'yu etkinleştir."
+        "title": "Yönergeleri izle",
+        "bodyHtml": "<strong>Connect</strong> düğmesine tıkla; Apple, Google veya e-posta ile giriş yap ve erişim ver."
       },
       "done": {
         "title": "Hepsi bu — sor yeter",
         "bodyHtml": "<em>“Nisan harcamalarım marta kıyasla nasıl?”</em> Claude cevabı senin verilerinden verir."
+      },
+      "manual": {
+        "summary": "Claude Code mu kullanıyorsun, yoksa elle eklemeyi mi tercih ediyorsun?",
+        "pre": "Önce",
+        "mid": "veya Claude Desktop'ta",
+        "settingsPath": "Settings → Connectors",
+        "addConnector": "Add custom connector",
+        "end": " adımına git.",
+        "nameLabel": "Name:",
+        "serverLabel": "Server URL:",
+        "addHtml": "<strong>Add</strong>'e tıkla; Apple, Google veya e-posta ile giriş yap, sonra herhangi bir sohbette bağlayıcılar menüsünden <strong>Manilo</strong>'yu etkinleştir.",
+        "legacyPre": "Bağlantıyı eski",
+        "legacyPost": "adresiyle mi kurmuştun? Çalışmaya devam ediyor — yeniden bağlanmana gerek yok.",
+        "claudeCode": "Claude Code'da bu komutu çalıştır, ardından /mcp üzerinden giriş yap:"
       },
       "morePre": "Claude'a bir banka ekstresi bırakıp içe aktartman da mümkün — ayrıntılar",
       "moreLink": "adım adım anlatımda",

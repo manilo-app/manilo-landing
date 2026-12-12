@@ -1,11 +1,11 @@
 ---
 title: "Connect Claude, Cursor and other MCP clients"
-description: "Add https://api.manilo.app/mcp as a server in Claude, Cursor or any MCP client, then sign in with your Manilo account. No install, no API key."
-updated: 2026-10-25
+description: "Add Manilo from Claude's connector directory, or add https://api.manilo.app/mcp in Cursor or any MCP client, then sign in. No install, no API key."
+updated: 2026-12-12
 section: connect
 ---
 
-To connect Claude, Cursor or another MCP client to Manilo, add https://api.manilo.app/mcp as a server in the client and sign in with your Manilo account. Manilo hosts the server, so there is nothing to install on your computer.
+To connect Claude to Manilo, add Manilo from Claude's connector directory and sign in with your Manilo account; in Cursor or another MCP client, add https://api.manilo.app/mcp as a server and sign in the same way. Manilo hosts the server, so there is nothing to install on your computer.
 
 ## What is MCP?
 
@@ -25,9 +25,11 @@ Manilo Cloud is required, at $5.99/month or $39.99/year, and it starts with a 7-
 
 In claude.ai or the Claude Desktop app:
 
-1. Open Settings, go to Connectors and choose Add custom connector.
-2. Type Manilo as the name and https://api.manilo.app/mcp as the server URL.
-3. Click Add, then sign in to Manilo on the page that opens.
+1. Open [Manilo in Claude's connector directory](https://claude.ai/directory/connectors/ledgy).
+2. Click **Connect**.
+3. Sign in to Manilo on the page that opens and approve access.
+
+To add it manually instead, open Settings, go to Connectors, choose Add custom connector, and enter Manilo as the name and https://api.manilo.app/mcp as the server URL.
 
 ## Connect Cursor
 

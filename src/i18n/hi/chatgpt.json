@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "मुझे ChatGPT का कौन-सा प्लान चाहिए? क्या मुफ़्त प्लान चलेगा?",
-        "a": "ChatGPT में Manilo ऐप सीधे ऐप लिंक से जुड़ जाता है, कोई खास सेटअप नहीं चाहिए; जहाँ ChatGPT ऐप्स उपलब्ध हैं, वहाँ मुफ़्त प्लान भी चलता है। मैन्युअल Developer-mode वाले रास्ते के लिए ChatGPT Plus, Pro या Business चाहिए। Claude के कस्टम कनेक्टर claude.ai और Claude Desktop पर चलते हैं। Cursor, Windsurf और OAuth के साथ remote सर्वर सपोर्ट करने वाले बाकी MCP क्लाइंट भी चलते हैं।"
+        "a": "ChatGPT में Manilo ऐप सीधे ऐप लिंक से जुड़ जाता है, कोई खास सेटअप नहीं चाहिए; जहाँ ChatGPT ऐप्स उपलब्ध हैं, वहाँ मुफ़्त प्लान भी चलता है। मैन्युअल Developer-mode वाले रास्ते के लिए ChatGPT Plus, Pro या Business चाहिए। Claude में Manilo कनेक्टर डायरेक्टरी से जुड़ता है, claude.ai पर भी और Claude Desktop में भी। Cursor, Windsurf और OAuth के साथ remote सर्वर सपोर्ट करने वाले बाकी MCP क्लाइंट भी चलते हैं।"
       },
       {
         "id": "more",

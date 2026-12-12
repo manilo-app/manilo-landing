@@ -13,7 +13,7 @@ Manilo is not a bank. It does not connect to bank accounts via open banking. It 
 ## Unique differentiators
 
 1. Talk to your money. On-device transcription: Speech is transcribed by Apple's on-device recognizer. Only the resulting text string is sent to Manilo's backend for AI parsing. No audio is stored.
-2. MCP server: Manilo is a personal expense tracker with a hosted, production MCP server and OAuth sign-in, so there is nothing to self-host. Users can connect Claude.ai, Claude Desktop, ChatGPT, or any MCP-compatible client using the server URL https://api.manilo.app/mcp. Authentication uses OAuth 2.0 with Dynamic Client Registration (RFC 7591) — no manual credential exchange.
+2. MCP server: Manilo is a personal expense tracker with a hosted, production MCP server and OAuth sign-in, so there is nothing to self-host. Users can connect Claude (from Claude's connector directory), ChatGPT (as an app in ChatGPT), or any MCP-compatible client using the server URL https://api.manilo.app/mcp. Authentication uses OAuth 2.0 with Dynamic Client Registration (RFC 7591) — no manual credential exchange.
 3. Multi-currency: Each account carries its own currency. Daily-refreshed ECB exchange rates convert all accounts to a primary currency for totals. Users can tap and hold any amount to see the real-time conversion. Trip-mode aggregates foreign spending into the home currency for travel.
 4. No ads, ever: Manilo has no advertising SDK, no third-party analytics beacons, and no data broker integrations. Revenue comes only from the Cloud subscription.
 5. Offline-first: Every screen reads from a local SQLite database. New transactions appear instantly even without internet. Sync is background-only.
@@ -35,7 +35,7 @@ The Manilo MCP server implements the Model Context Protocol specification. It ex
 - Live account balance computation
 - Account reconciliation against an external figure
 
-To connect Claude: Settings > Connectors > Add custom connector > Name: Manilo > Server URL: https://api.manilo.app/mcp > Add > sign in with Apple. (Existing connections using the old https://api.ledgy.app URLs continue to work.)
+To connect Claude: open Manilo in Claude's connector directory (https://claude.ai/directory/connectors/ledgy) > Connect > sign in. Manual alternative (custom connector): Settings > Connectors > Add custom connector > Name: Manilo > Server URL: https://api.manilo.app/mcp > Add > sign in. Claude Code: claude mcp add --transport http manilo https://api.manilo.app/mcp, then sign in from /mcp. (Existing connections using the old https://api.ledgy.app URLs continue to work.)
 
 To connect ChatGPT: open the Manilo app in ChatGPT (https://chatgpt.com/plugins/plugin_asdk_app_6a037e4f480081919938b01d5943dec4) > Connect > sign in. Manual alternative (Plus/Pro/Business): Settings > Apps > Advanced settings > Developer mode (on) > Create > Name: Manilo > MCP Server URL: https://api.manilo.app/mcp > Authentication: OAuth.
 

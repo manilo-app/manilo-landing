@@ -125,7 +125,7 @@
       {
         "id": "plans",
         "q": "我需要哪个 ChatGPT 套餐？免费版能用吗？",
-        "a": "ChatGPT 中的 Manilo 应用直接通过应用链接连接，无需特殊设置；在 ChatGPT 应用可用的地区，免费版就能用。手动的开发者模式路线需要 ChatGPT Plus、Pro 或 Business。Claude 自定义连接器适用于 claude.ai 和 Claude Desktop。Cursor、Windsurf 以及其他支持带 OAuth 远程服务器的 MCP 客户端也都可以。"
+        "a": "ChatGPT 中的 Manilo 应用直接通过应用链接连接，无需特殊设置；在 ChatGPT 应用可用的地区，免费版就能用。手动的开发者模式路线需要 ChatGPT Plus、Pro 或 Business。在 Claude 中，可通过连接器目录连接 Manilo，claude.ai 和 Claude Desktop 均适用。Cursor、Windsurf 以及其他支持带 OAuth 远程服务器的 MCP 客户端也都可以。"
       },
       {
         "id": "more",

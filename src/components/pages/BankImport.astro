@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { APP_STORE_URL, CHATGPT_APP_URL, DASHBOARD_URL, MCP_URL, SITE } from '../../consts';
+import { APP_STORE_URL, CHATGPT_APP_URL, CLAUDE_CONNECTOR_URL, DASHBOARD_URL, SITE } from '../../consts';
 import { BANKS, type Bank } from '../../data/banks';
 
 interface Props {
@@ -25,7 +25,7 @@ const faq = [
   },
   {
     q: 'Does it work in Claude too?',
-    a: `Yes. Add Manilo as a custom connector in Claude (Settings, Connectors, Add custom connector) with the server URL ${MCP_URL}, sign in, and upload the same file. Cursor and other MCP clients work as well.`,
+    a: `Yes. Add Manilo from Claude's connector directory (${CLAUDE_CONNECTOR_URL}), sign in, and upload the same file. Cursor and other MCP clients work as well.`,
   },
   {
     q: `Does Manilo connect to ${bank.name} automatically?`,
@@ -45,7 +45,7 @@ const howToLd = {
   totalTime: 'PT3M',
   step: [
     { name: `Download your ${bank.name} statement`, text: `${bank.pdf.join(' ')} A CSV export works too.` },
-    { name: 'Open Manilo in ChatGPT or Claude', text: 'Open the Manilo app in ChatGPT, or add Manilo as a custom connector in Claude, and sign in.' },
+    { name: 'Open Manilo in ChatGPT or Claude', text: "Open the Manilo app in ChatGPT, or add Manilo from Claude's connector directory, and sign in." },
     { name: 'Upload the file and say "import this statement"', text: 'The assistant maps every row to your categories, creates the transactions in one batch, and replies with a link to your dashboard.' },
   ].map((s, i) => ({ '@type': 'HowToStep', position: i + 1, ...s, ...(i === 0 && { url: `${SITE}${path}#download` }) })),
 };
@@ -131,7 +131,7 @@ const breadcrumbLd = {
 
     <section id="open">
       <h2 data-num="02">Open Manilo in ChatGPT or Claude</h2>
-      <p>In ChatGPT, open the <a href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open Manilo in ChatGPT" data-cta-position="step">Manilo app</a> and sign in with Apple, Google, or email. In Claude, add Manilo as a custom connector with the server URL <code>{MCP_URL}</code>; the <a href="/integrations">integrations page</a> walks through every client.</p>
+      <p>In ChatGPT, open the <a href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open Manilo in ChatGPT" data-cta-position="step">Manilo app</a> and sign in with Apple, Google, or email. In Claude, open Manilo in the <a href={CLAUDE_CONNECTOR_URL} target="_blank" rel="noopener noreferrer" data-cta="Connect Manilo to Claude" data-cta-position="step">connector directory</a> and click Connect; the <a href="/integrations">integrations page</a> walks through every client.</p>
       <div class="cg-hero-ctas">
         <a class="btn btn--primary" href={CHATGPT_APP_URL} target="_blank" rel="noopener noreferrer" data-cta="Open Manilo in ChatGPT" data-cta-position="step">Open Manilo in ChatGPT</a>
         <a class="btn btn--secondary" href="/integrations#claude" data-cta="Connect Claude" data-cta-position="step">Connect Claude</a>
